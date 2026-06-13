@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rectGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="partnerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Card -->
+  <rect width="400" height="250" rx="16" fill="url(#rectGrad)" stroke="rgba(255, 255, 255, 0.05)" stroke-width="2" />
+  
+  <!-- Dashboard Main Window mockup -->
+  <g transform="translate(40, 40)">
+    <rect width="320" height="150" rx="10" fill="#0f172a" stroke="rgba(255,255,255,0.1)" stroke-width="2" />
+    <!-- Header of Dashboard -->
+    <rect width="320" height="25" rx="10" fill="#1e293b" />
+    <circle cx="15" cy="12.5" r="4" fill="#ef4444" />
+    <circle cx="28" cy="12.5" r="4" fill="#eab308" />
+    <circle cx="41" cy="12.5" r="4" fill="#22c55e" />
+    <rect x="70" y="7" width="180" height="11" rx="3" fill="#0f172a" />
+    
+    <!-- User Grid Cards inside Dashboard -->
+    <!-- Card 1 -->
+    <g transform="translate(15, 40)">
+      <rect width="85" height="90" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.05)" stroke-width="1.5" />
+      <circle cx="42.5" cy="30" r="16" fill="url(#partnerGrad)" />
+      <!-- Small icon/plus indicating add/edit -->
+      <rect x="15" y="60" width="55" height="8" rx="2" fill="rgba(255,255,255,0.3)" />
+      <rect x="25" y="73" width="35" height="6" rx="2" fill="#22c55e" />
+    </g>
+
+    <!-- Card 2 -->
+    <g transform="translate(115, 40)">
+      <rect width="85" height="90" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.05)" stroke-width="1.5" />
+      <circle cx="42.5" cy="30" r="16" fill="#8b5cf6" />
+      <rect x="15" y="60" width="55" height="8" rx="2" fill="rgba(255,255,255,0.3)" />
+      <rect x="25" y="73" width="35" height="6" rx="2" fill="#0ea5e9" />
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(215, 40)">
+      <rect width="85" height="90" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.05)" stroke-width="1.5" />
+      <circle cx="42.5" cy="30" r="16" fill="#0ea5e9" />
+      <rect x="15" y="60" width="55" height="8" rx="2" fill="rgba(255,255,255,0.3)" />
+      <rect x="25" y="73" width="35" height="6" rx="2" fill="#8b5cf6" />
+    </g>
+  </g>
+
+  <text x="200" y="215" fill="#94a3b8" font-size="14" font-family="'Outfit', sans-serif" text-anchor="middle" font-weight="600">PARTNER PORTAL &amp; ACCESS CONTROL</text>
+</svg>

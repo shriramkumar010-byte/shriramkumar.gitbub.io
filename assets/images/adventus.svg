@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="advBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+    <linearGradient id="advAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="advGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+    <filter id="advGlow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="250" fill="url(#advBg)" rx="10"/>
+
+  <!-- Globe / World icon (multi-country) -->
+  <circle cx="72" cy="80" r="38" fill="none" stroke="url(#advAccent)" stroke-width="1.5" opacity="0.5"/>
+  <ellipse cx="72" cy="80" rx="18" ry="38" fill="none" stroke="url(#advAccent)" stroke-width="1" opacity="0.3"/>
+  <line x1="34" y1="80" x2="110" y2="80" stroke="url(#advAccent)" stroke-width="1" opacity="0.3"/>
+  <line x1="40" y1="62" x2="104" y2="62" stroke="url(#advAccent)" stroke-width="0.8" opacity="0.25"/>
+  <line x1="40" y1="98" x2="104" y2="98" stroke="url(#advAccent)" stroke-width="0.8" opacity="0.25"/>
+  <!-- Location pins -->
+  <circle cx="58" cy="68" r="4" fill="#0ea5e9" filter="url(#advGlow)"/>
+  <circle cx="87" cy="75" r="4" fill="#8b5cf6" filter="url(#advGlow)"/>
+  <circle cx="68" cy="92" r="4" fill="#10b981" filter="url(#advGlow)"/>
+  <!-- Label -->
+  <text x="72" y="132" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#94a3b8">Multi-Country</text>
+
+  <!-- Arrow connections from globe to cards -->
+  <line x1="110" y1="80" x2="145" y2="80" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.6"/>
+  <polygon points="142,76 150,80 142,84" fill="#0ea5e9" opacity="0.7"/>
+
+  <!-- Student Card (left panel) -->
+  <rect x="152" y="30" width="110" height="90" rx="8" fill="rgba(14,165,233,0.08)" stroke="rgba(14,165,233,0.3)" stroke-width="1"/>
+  <text x="207" y="50" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#0ea5e9" font-weight="600">Student Portal</text>
+  <!-- Profile icon -->
+  <circle cx="207" cy="68" r="11" fill="rgba(14,165,233,0.15)" stroke="#0ea5e9" stroke-width="1"/>
+  <text x="207" y="72" text-anchor="middle" font-size="12" fill="#0ea5e9">👤</text>
+  <!-- Progress bar rows -->
+  <rect x="164" y="88" width="75" height="4" rx="2" fill="rgba(255,255,255,0.06)"/>
+  <rect x="164" y="88" width="58" height="4" rx="2" fill="url(#advAccent)"/>
+  <text x="246" y="92" font-size="6" fill="#94a3b8">App</text>
+  <rect x="164" y="97" width="75" height="4" rx="2" fill="rgba(255,255,255,0.06)"/>
+  <rect x="164" y="97" width="40" height="4" rx="2" fill="url(#advGreen)"/>
+  <text x="246" y="101" font-size="6" fill="#94a3b8">Docs</text>
+  <rect x="164" y="106" width="75" height="4" rx="2" fill="rgba(255,255,255,0.06)"/>
+  <rect x="164" y="106" width="68" height="4" rx="2" fill="url(#advAccent)"/>
+  <text x="246" y="110" font-size="6" fill="#94a3b8">Track</text>
+
+  <!-- Recruiter Card (right panel) -->
+  <rect x="152" y="134" width="110" height="80" rx="8" fill="rgba(139,92,246,0.08)" stroke="rgba(139,92,246,0.3)" stroke-width="1"/>
+  <text x="207" y="152" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#8b5cf6" font-weight="600">Recruiter Panel</text>
+  <!-- Mini table rows -->
+  <rect x="163" y="159" width="90" height="6" rx="2" fill="rgba(139,92,246,0.2)"/>
+  <text x="208" y="164" text-anchor="middle" font-size="5.5" fill="#a78bfa">Applications Overview</text>
+  <rect x="163" y="169" width="42" height="5" rx="1" fill="rgba(139,92,246,0.15)"/>
+  <rect x="209" y="169" width="44" height="5" rx="1" fill="rgba(16,185,129,0.2)"/>
+  <rect x="163" y="177" width="55" height="5" rx="1" fill="rgba(139,92,246,0.15)"/>
+  <rect x="222" y="177" width="31" height="5" rx="1" fill="rgba(14,165,233,0.2)"/>
+  <rect x="163" y="185" width="35" height="5" rx="1" fill="rgba(139,92,246,0.15)"/>
+  <rect x="202" y="185" width="51" height="5" rx="1" fill="rgba(251,146,60,0.2)"/>
+  <text x="207" y="205" text-anchor="middle" font-family="Inter,sans-serif" font-size="6.5" fill="#64748b">Laravel · Vue.js · MySQL</text>
+
+  <!-- Right side: CI/CD Pipeline -->
+  <rect x="280" y="30" width="105" height="190" rx="8" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="333" y="50" text-anchor="middle" font-family="Inter,sans-serif" font-size="8" fill="#94a3b8" font-weight="600">CI / CD Pipeline</text>
+
+  <!-- Pipeline steps -->
+  <!-- Bitbucket -->
+  <rect x="293" y="58" width="80" height="22" rx="5" fill="rgba(14,165,233,0.15)" stroke="rgba(14,165,233,0.4)" stroke-width="1"/>
+  <text x="333" y="71" text-anchor="middle" font-size="7.5" fill="#0ea5e9" font-weight="600">Bitbucket Push</text>
+
+  <line x1="333" y1="80" x2="333" y2="90" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="329,88 333,96 337,88" fill="#0ea5e9" opacity="0.7"/>
+
+  <!-- Pipeline -->
+  <rect x="293" y="96" width="80" height="22" rx="5" fill="rgba(139,92,246,0.15)" stroke="rgba(139,92,246,0.4)" stroke-width="1"/>
+  <text x="333" y="109" text-anchor="middle" font-size="7.5" fill="#a78bfa" font-weight="600">BB Pipelines</text>
+
+  <line x1="333" y1="118" x2="333" y2="128" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="329,126 333,134 337,126" fill="#8b5cf6" opacity="0.7"/>
+
+  <!-- Build -->
+  <rect x="293" y="134" width="80" height="22" rx="5" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.4)" stroke-width="1"/>
+  <text x="333" y="147" text-anchor="middle" font-size="7.5" fill="#10b981" font-weight="600">Build &amp; Test</text>
+
+  <line x1="333" y1="156" x2="333" y2="166" stroke="#10b981" stroke-width="1.5" stroke-dasharray="3,2"/>
+  <polygon points="329,164 333,172 337,164" fill="#10b981" opacity="0.7"/>
+
+  <!-- Deploy -->
+  <rect x="293" y="172" width="80" height="22" rx="5" fill="rgba(251,191,36,0.15)" stroke="rgba(251,191,36,0.4)" stroke-width="1"/>
+  <text x="333" y="185" text-anchor="middle" font-size="7.5" fill="#fbbf24" font-weight="600">Multi-Country Deploy</text>
+
+  <!-- Bottom label -->
+  <text x="200" y="235" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#475569">Adventus.io — Global SaaS Platform · Laravel · Vue.js · Bitbucket CI/CD</text>
+</svg>
