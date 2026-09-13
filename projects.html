@@ -1,26 +1,29 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projects | Shriram Kumar</title>
-    <meta name="description" content="Featured engineering projects by Shriram Kumar — PM Wani government Wi-Fi platform, Adventus.io student SaaS, restaurant management, inventory systems, e-commerce, and cloud infrastructure projects.">
-    <meta name="keywords" content="Portfolio projects, Laravel Projects, PM Wani, Adventus SaaS, DevOps, AWS cloud, full stack developer">
+    <meta name="description"
+        content="Featured engineering projects by Shriram Kumar — PM Wani government Wi-Fi platform, Adventus.io student SaaS, restaurant management, inventory systems, e-commerce, and cloud infrastructure projects.">
+    <meta name="keywords"
+        content="Portfolio projects, Laravel Projects, PM Wani, Adventus SaaS, DevOps, AWS cloud, full stack developer">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Projects | Shriram Kumar">
-    <meta property="og:description" content="Explore Shriram Kumar's full-stack and DevOps projects — government Wi-Fi platforms, global SaaS systems, and cloud deployments.">
+    <meta property="og:description"
+        content="Explore Shriram Kumar's full-stack and DevOps projects — government Wi-Fi platforms, global SaaS systems, and cloud deployments.">
     <meta property="og:image" content="assets/images/profile.jpg">
 
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>⚡</text></svg>">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>⚡</text></svg>">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme') || 'dark';
-            document.documentElement.setAttribute('data-bs-theme', savedTheme);
+        (function () {
+            document.documentElement.setAttribute('data-bs-theme', 'light');
         })();
     </script>
 </head>
@@ -39,9 +42,10 @@
             <a class="navbar-brand" href="index.html">
                 <span class="code-symbol">&lt;</span>Shriram Kumar<span class="code-symbol">/&gt;</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
@@ -52,11 +56,13 @@
                     <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <!-- Theme Toggle commented out: Light theme only
                     <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
                         <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
-              <i class="bi bi-sun-fill"></i>
-            </button>
+               <i class="bi bi-sun-fill"></i>
+             </button>
                     </li>
+                    -->
                 </ul>
             </div>
         </div>
@@ -68,7 +74,9 @@
             <div class="section-title-wrapper animate-on-scroll">
                 <span class="section-subtitle">MY PORTFOLIO</span>
                 <h1 class="section-title">Featured Projects</h1>
-                <p class="section-desc">Real-world software engineering and DevOps projects — from government-backed public Wi-Fi platforms to global multi-country SaaS systems.</p>
+                <p class="section-desc">Real-world software engineering and DevOps projects — from government-backed
+                    public Wi-Fi platforms and global multi-country SaaS systems, to enterprise ERP platforms like
+                    Accutech ERP, product apps like Colifyd, and LMS platforms like the AiCerts Partner Portal.</p>
             </div>
         </div>
     </section>
@@ -87,42 +95,357 @@
             <!-- Projects Row -->
             <div class="row g-4 justify-content-center" id="projectsGrid">
 
+                <!-- ===================== PROJECT: THEHEALERNET.IN — HEALTHCARE ===================== -->
+                <div class="col-md-6 col-lg-4 project-item animate-on-scroll" data-category="fullstack">
+                    <div class="glass-card d-flex flex-column justify-content-between h-100">
+                        <div>
+                            <div class="project-img-wrapper">
+                                <img src="assets/images/thehealernet.svg"
+                                    alt="TheHealerNet.in — Healthcare Service Management Platform" class="project-img">
+                                <div class="project-img-overlay">
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="https://thehealernet.in" target="_blank" class="project-link-btn"
+                                        aria-label="Visit TheHealerNet.in"><i class="bi bi-link-45deg"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- Tag Badge -->
+                            <div class="mb-2">
+                                <span class="project-tag-badge badge-healthcare"><i class="bi bi-hospital me-1"></i>
+                                    CLIENT PROJECT — HEALTHCARE</span>
+                                <div class="mt-1">
+                                    <a href="https://thehealernet.in" target="_blank" rel="noopener noreferrer"
+                                        class="project-domain-link">
+                                        <i class="bi bi-globe me-1"></i>thehealernet.in <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <h3 class="h5 fw-bold mt-2">TheHealerNet.in — Healthcare Service Management Platform</h3>
+                            <p class="text-secondary" style="font-size:0.9rem;">
+                                Delivered a full-stack healthcare service platform end-to-end for a live client, from
+                                architecture to production deployment. Built the frontend with the latest React.js and
+                                the backend with Laravel, including a custom admin panel to manage jobs, service
+                                queries, and structured location data across India.
+                            </p>
+
+                            <h5 class="h6 fw-bold mt-3 mb-2" style="color:var(--accent-primary); font-size:0.85rem;">Key
+                                Highlights:</h5>
+                            <ul class="text-secondary ps-3 mb-3" style="font-size:0.87rem; line-height:1.85;">
+                                <li>Admin dashboard for managing jobs and customer queries with status tracking</li>
+                                <li>Bulk Country / State / City data import for location-based service listings</li>
+                                <li>WhatsApp-based category management for lead routing and communication</li>
+                                <li>Provisioned and configured client's AWS cloud infrastructure from scratch</li>
+                                <li>Hosted on AWS EC2 with server-level monitoring and uptime tracking</li>
+                                <li>Automated GitHub CI/CD pipeline for build, test, and deployment</li>
+                            </ul>
+
+                            <div class="project-tech-list">
+                                <span class="project-tech-badge">React.js</span>
+                                <span class="project-tech-badge">Laravel</span>
+                                <span class="project-tech-badge">PHP</span>
+                                <span class="project-tech-badge">AWS EC2</span>
+                                <span class="project-tech-badge">GitHub CI/CD</span>
+                                <span class="project-tech-badge">WhatsApp API</span>
+                                <span class="project-tech-badge">MySQL</span>
+                                <span class="project-tech-badge">REST API</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 mt-3">
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://thehealernet.in" target="_blank" class="btn btn-gradient btn-sm"><i
+                                    class="bi bi-globe"></i> Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===================== PROJECT: COLIFYD.IN — PLATFORM UPGRADE ===================== -->
+                <div class="col-md-6 col-lg-4 project-item animate-on-scroll" data-category="fullstack devops">
+                    <div class="glass-card d-flex flex-column justify-content-between h-100">
+                        <div>
+                            <div class="project-img-wrapper">
+                                <img src="assets/images/colifyd.svg"
+                                    alt="Colifyd.in — Platform Enhancement & Infrastructure Management"
+                                    class="project-img">
+                                <div class="project-img-overlay">
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="https://colifyd.in" target="_blank" class="project-link-btn"
+                                        aria-label="Visit Colifyd.in"><i class="bi bi-link-45deg"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- Tag Badge -->
+                            <div class="mb-2">
+                                <span class="project-tag-badge badge-upgrade"><i
+                                        class="bi bi-arrow-up-circle-fill me-1"></i> BACKEND / FULL STACK —
+                                    UPGRADE</span>
+                                <div class="mt-1">
+                                    <a href="https://colifyd.in" target="_blank" rel="noopener noreferrer"
+                                        class="project-domain-link">
+                                        <i class="bi bi-globe me-1"></i>colifyd.in <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <h3 class="h5 fw-bold mt-2">Colifyd.in — Platform Enhancement &amp; Infrastructure
+                                Management</h3>
+                            <p class="text-secondary" style="font-size:0.9rem;">
+                                Took ownership of the existing Colifyd.in platform to extend it with new business-driven
+                                features while managing the underlying cloud infrastructure, without disrupting the live
+                                production environment.
+                            </p>
+
+                            <h5 class="h6 fw-bold mt-3 mb-2" style="color:var(--accent-primary); font-size:0.85rem;">Key
+                                Highlights:</h5>
+                            <ul class="text-secondary ps-3 mb-3" style="font-size:0.87rem; line-height:1.85;">
+                                <li>Designed and shipped new business feature modules based on evolving requirements
+                                </li>
+                                <li>Ongoing AWS server management — configuration, scaling, and maintenance</li>
+                                <li>Managed source control and release workflow via GitHub</li>
+                                <li>Improved release stability through structured branching and deployment practices
+                                </li>
+                            </ul>
+
+                            <div class="project-tech-list">
+                                <span class="project-tech-badge">Full Stack</span>
+                                <span class="project-tech-badge">PHP</span>
+                                <span class="project-tech-badge">AWS EC2</span>
+                                <span class="project-tech-badge">Cloud Infrastructure</span>
+                                <span class="project-tech-badge">GitHub Workflow</span>
+                                <span class="project-tech-badge">Branching &amp; Release</span>
+                                <span class="project-tech-badge">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 mt-3">
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://colifyd.in" target="_blank" class="btn btn-gradient btn-sm"><i
+                                    class="bi bi-globe"></i> Live Site</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===================== PROJECT: COLIFYD TEAM APP ===================== -->
+                <div class="col-md-6 col-lg-4 project-item animate-on-scroll" data-category="fullstack">
+                    <div class="glass-card d-flex flex-column justify-content-between h-100">
+                        <div>
+                            <div class="project-img-wrapper">
+                                <img src="assets/images/colifyd-app.svg"
+                                    alt="Colifyd Team App — Android Application with Native PHP Backend"
+                                    class="project-img">
+                                <div class="project-img-overlay">
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="https://play.google.com/store/search?q=colifyd+team&c=apps" target="_blank"
+                                        class="project-link-btn" aria-label="View on Google Play"><i
+                                            class="bi bi-google-play"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- Tag Badge -->
+                            <div class="mb-2">
+                                <span class="project-tag-badge badge-mobile"><i class="bi bi-phone-fill me-1"></i>
+                                    MOBILE / BACKEND</span>
+                                <div class="mt-1">
+                                    <a href="https://play.google.com/store/search?q=colifyd+team&c=apps" target="_blank"
+                                        rel="noopener noreferrer" class="project-domain-link">
+                                        <i class="bi bi-google-play me-1"></i>Colifyd Team (Google Play) <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <h3 class="h5 fw-bold mt-2">Colifyd Team App — Android Application with Native PHP Backend
+                            </h3>
+                            <p class="text-secondary" style="font-size:0.9rem;">
+                                Built and extended the backend for Colifyd's Android team app using native PHP, adding
+                                critical trust and finance features to support field operations, and designed the admin
+                                panel's access control system from the ground up.
+                            </p>
+
+                            <h5 class="h6 fw-bold mt-3 mb-2" style="color:var(--accent-primary); font-size:0.85rem;">Key
+                                Highlights:</h5>
+                            <ul class="text-secondary ps-3 mb-3" style="font-size:0.87rem; line-height:1.85;">
+                                <li>Implemented Aadhaar-based identity verification for team member onboarding</li>
+                                <li>Added and revamped the in-app wallet / balance system</li>
+                                <li>Integrated a payment gateway for in-app transactions</li>
+                                <li>Built a role- and permission-based admin login system (RBAC) for the admin panel
+                                </li>
+                                <li>Delivered ongoing feature updates alongside the core Android app team</li>
+                            </ul>
+
+                            <div class="project-tech-list">
+                                <span class="project-tech-badge">Native PHP</span>
+                                <span class="project-tech-badge">Android REST API</span>
+                                <span class="project-tech-badge">Aadhaar Verification</span>
+                                <span class="project-tech-badge">Wallet System</span>
+                                <span class="project-tech-badge">Payment Gateway</span>
+                                <span class="project-tech-badge">RBAC Admin</span>
+                                <span class="project-tech-badge">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="d-flex gap-3 mt-3">
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://play.google.com/store/search?q=colifyd+team&c=apps" target="_blank"
+                                class="btn btn-gradient btn-sm"><i class="bi bi-google-play"></i> Google Play</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===================== PROJECT: ACCUTECH ERP — ENTERPRISE SAAS ===================== -->
+                <div class="col-md-6 col-lg-6 project-item animate-on-scroll" data-category="fullstack devops">
+                    <div class="glass-card d-flex flex-column justify-content-between h-100 position-relative">
+                        <span class="project-status-ribbon"><span class="status-pulse-dot"></span>IN PROGRESS —
+                            ARCHITECTURE LEAD &amp; SENIOR SOFTWARE DEVELOPER</span>
+                        <div>
+                            <div class="project-img-wrapper">
+                                <img src="assets/images/accutech-erp.svg"
+                                    alt="Accutech ERP — Enterprise SaaS Platform & Technology Migration"
+                                    class="project-img">
+                                <div class="project-img-overlay">
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="contact.html" class="project-link-btn"
+                                        aria-label="Architecture & Migration Details"><i
+                                            class="bi bi-gear-wide-connected"></i></a>
+                                    <a href="https://accutecherp.com/" target="_blank" class="project-link-btn"
+                                        aria-label="Visit Accutech ERP"><i class="bi bi-link-45deg"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- Tag Badge -->
+                            <div class="mb-2">
+                                <span class="project-tag-badge badge-enterprise"><i class="bi bi-buildings me-1"></i>
+                                    SAAS / ENTERPRISE — MBS FORMULATION</span>
+                                <div class="mt-1">
+                                    <a href="https://accutecherp.com/" target="_blank" rel="noopener noreferrer"
+                                        class="project-domain-link">
+                                        <i class="bi bi-globe me-1"></i>accutecherp.com <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <h3 class="h4 fw-bold">Accutech ERP — Enterprise SaaS Platform &amp; Technology Migration
+                            </h3>
+                            <p class="text-secondary" style="font-size:0.92rem;">
+                                Accutech ERP is a market-facing enterprise SaaS platform built for MBS Formulation —
+                                grown beyond a traditional internal ERP into a broader commercial system used across the
+                                current market. Extended the platform with company sourcing, personal shopping, product
+                                rate reporting, and Meta Ads integration, among other modules. Currently leading the
+                                full technology migration of Accutech ERP to a modern stack — owning the architecture,
+                                backend, and API layer end-to-end.
+                            </p>
+
+                            <h5 class="h6 fw-bold mt-3 mb-2" style="color:var(--accent-primary); font-size:0.88rem;">Key
+                                Highlights:</h5>
+                            <ul class="text-secondary ps-3 mb-3" style="font-size:0.88rem; line-height:1.85;">
+                                <li>Extended core ERP with market-facing modules: company sourcing, personal shopping,
+                                    product rate reporting, Meta Ads integration</li>
+                                <li>Leading the platform's migration to <strong>React.js</strong> (frontend) +
+                                    <strong>Laravel</strong> (backend)
+                                </li>
+                                <li>Redesigning the system with a modular, module-based architecture for scalability
+                                </li>
+                                <li>Containerizing services with <strong>Docker</strong> and deploying on
+                                    <strong>AWS</strong>
+                                </li>
+                                <li>Acting as lead architect — owning system design and building all module-level REST
+                                    APIs consumed by the React frontend</li>
+                                <li>Coordinating the migration across frontend and backend teams</li>
+                            </ul>
+
+                            <div class="project-tech-list mt-3">
+                                <span class="project-tech-badge">React.js</span>
+                                <span class="project-tech-badge">Laravel</span>
+                                <span class="project-tech-badge">PHP</span>
+                                <span class="project-tech-badge">Docker</span>
+                                <span class="project-tech-badge">AWS</span>
+                                <span class="project-tech-badge">REST APIs</span>
+                                <span class="project-tech-badge">Modular Arch</span>
+                                <span class="project-tech-badge">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 mt-4">
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source Code</a>
+                            <a href="https://accutecherp.com/" target="_blank" class="btn btn-gradient btn-sm"><i
+                                    class="bi bi-globe me-1"></i> Live Platform</a>
+                            <a href="contact.html" class="btn btn-outline-custom btn-sm"><i
+                                    class="bi bi-gear-wide-connected me-1"></i> Migration Architecture</a>
+                        </div>
+                    </div>
+                </div>
+
                 <!-- ===================== PROJECT 1: PM WANI — GOVERNMENT FEATURED ===================== -->
                 <div class="col-md-6 col-lg-6 project-item animate-on-scroll" data-category="government fullstack">
                     <div class="glass-card project-card-featured d-flex flex-column justify-content-between h-100">
                         <span class="project-featured-ribbon">🏛️ Govt. Project</span>
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/p-wani.svg" alt="PM Wani Government Wi-Fi Platform Architecture" class="project-img">
+                                <img src="assets/images/p-wani.svg" alt="PM Wani Government Wi-Fi Platform Architecture"
+                                    class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="https://immunitynetworks.com/pmwani.html" target="_blank"
+                                        class="project-link-btn" aria-label="View PM Wani Platform"><i
+                                            class="bi bi-link-45deg"></i></a>
                                 </div>
                             </div>
 
                             <!-- Government Badge -->
                             <div class="mb-2">
-                                <span class="govt-badge"><i class="bi bi-shield-fill-check"></i> Government Initiative — PM Wani</span>
+                                <span class="govt-badge"><i class="bi bi-shield-fill-check"></i> Government Initiative —
+                                    PM Wani</span>
+                                <div class="mt-1">
+                                    <a href="https://immunitynetworks.com/pmwani.html" target="_blank"
+                                        rel="noopener noreferrer" class="project-domain-link">
+                                        <i class="bi bi-globe me-1"></i>immunitynetworks.com/pmwani.html <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                </div>
                             </div>
 
                             <h2 class="h4 fw-bold">PM Wani — Public Wi-Fi Platform</h2>
                             <p class="text-secondary" style="font-size:0.95rem;">
-                                Developed a <strong>government-initiated</strong> project under the PM WANI (Wi-Fi Access Network Interface) scheme aimed at providing affordable public Wi-Fi across India. Built the full-stack platform from scratch using
-                                <strong>PHP Laravel</strong>, with a comprehensive admin control panel, user captive portal, real-time network node monitoring, and integrated payment gateway.
+                                Developed a <strong>government-initiated</strong> project under the PM WANI (Wi-Fi
+                                Access Network Interface) scheme aimed at providing affordable public Wi-Fi across
+                                India. Built the full-stack platform from scratch using
+                                <strong>PHP Laravel</strong>, with a comprehensive admin control panel, user captive
+                                portal, real-time network node monitoring, and integrated payment gateway.
                             </p>
 
                             <h5 class="h6 fw-bold mt-3 mb-2" style="color:var(--accent-primary);">Key Deliverables:</h5>
                             <ul class="text-secondary ps-3 mb-3" style="font-size:0.9rem; line-height:1.9;">
-                                <li><strong>Admin Panel:</strong> Network settings management, user account control, data analytics dashboard, and billing reports.</li>
-                                <li><strong>Backend Services:</strong> Authentication, authorization, and data management using PHP Laravel, Filament, and Laravel Passport (OAuth).</li>
-                                <li><strong>User Portal:</strong> Public-facing captive portal for Wi-Fi service access — built with HTML, CSS, JavaScript, and AJAX.</li>
-                                <li><strong>Payment Gateway:</strong> Secure payment integration for Wi-Fi subscription billing (Razorpay).</li>
-                                <li><strong>Deployment:</strong> Deployed with Docker Compose; multi-environment configuration for staging and production.</li>
+                                <li><strong>Admin Panel:</strong> Network settings management, user account control,
+                                    data analytics dashboard, and billing reports.</li>
+                                <li><strong>Backend Services:</strong> Authentication, authorization, and data
+                                    management using PHP Laravel, Filament, and Laravel Passport (OAuth).</li>
+                                <li><strong>User Portal:</strong> Public-facing captive portal for Wi-Fi service access
+                                    — built with HTML, CSS, JavaScript, and AJAX.</li>
+                                <li><strong>Payment Gateway:</strong> Secure payment integration for Wi-Fi subscription
+                                    billing (Razorpay).</li>
+                                <li><strong>Deployment:</strong> Deployed with Docker Compose; multi-environment
+                                    configuration for staging and production.</li>
                             </ul>
 
                             <h5 class="h6 fw-bold mb-2" style="color:var(--accent-primary);">Achievement:</h5>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Successfully delivered a robust, scalable Wi-Fi solution supporting <em>digital inclusion</em> and bridging the digital divide in underserved communities across India.
+                                Successfully delivered a robust, scalable Wi-Fi solution supporting <em>digital
+                                    inclusion</em> and bridging the digital divide in underserved communities across
+                                India.
                             </p>
 
                             <div class="project-tech-list mt-3">
@@ -138,9 +461,11 @@
                                 <span class="project-tech-badge">Razorpay</span>
                             </div>
                         </div>
-                        <div class="d-flex gap-3 mt-4">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source Code</a>
-                            <a href="#" class="btn btn-gradient btn-sm"><i class="bi bi-wifi"></i> Live Platform</a>
+                        <div class="d-flex flex-wrap gap-2 mt-4">
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source Code</a>
+                            <a href="https://immunitynetworks.com/pmwani.html" target="_blank"
+                                class="btn btn-gradient btn-sm"><i class="bi bi-wifi"></i> Live Platform</a>
                         </div>
                     </div>
                 </div>
@@ -150,15 +475,45 @@
                     <div class="glass-card d-flex flex-column justify-content-between h-100">
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/adventus.svg" alt="Adventus.io Global Student Recruitment SaaS Platform" class="project-img">
+                                <img src="assets/images/adventus.svg"
+                                    alt="Adventus.io Global Student Recruitment SaaS Platform" class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="https://adventus.io" target="_blank" class="project-link-btn" aria-label="Visit Adventus.io"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="https://adventus.io/" target="_blank" class="project-link-btn"
+                                        aria-label="Visit Adventus.io"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://app.adventus.io/admin/login" target="_blank"
+                                        class="project-link-btn" aria-label="Adventus Admin Portal"><i
+                                            class="bi bi-shield-lock"></i></a>
                                 </div>
                             </div>
-                            <h3 class="h5 fw-bold mt-3">Adventus.io — Global Student Recruitment SaaS</h3>
+
+                            <!-- Tag Badge & Links -->
+                            <div class="mb-2">
+                                <span class="project-tag-badge"><i class="bi bi-building me-1"></i> GLOBAL EDTECH
+                                    SAAS</span>
+                                <div class="mt-1 d-flex flex-wrap gap-3 align-items-center">
+                                    <a href="https://adventus.io/" target="_blank" rel="noopener noreferrer"
+                                        class="project-domain-link">
+                                        <i class="bi bi-globe me-1"></i>adventus.io <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                    <a href="https://app.adventus.io/admin/login" target="_blank"
+                                        rel="noopener noreferrer" class="project-domain-link">
+                                        <i class="bi bi-shield-lock me-1"></i>app.adventus.io/admin <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <h3 class="h5 fw-bold mt-2">Adventus.io — Global Student Recruitment SaaS</h3>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Engineered large-scale <strong>multi-tenant SaaS</strong> applications for Adventus.io — a global platform connecting students with universities across multiple countries. Built the complete <strong>Student Portal</strong>                                (profiles, admission applications, course search, document uploads, real-time application tracking) and the <strong>Recruiter Panel</strong>.
+                                Engineered large-scale <strong>multi-tenant SaaS</strong> applications for Adventus.io —
+                                a global platform connecting students with universities across multiple countries. Built
+                                the complete <strong>Student Portal</strong> (profiles, admission applications, course
+                                search, document uploads, real-time application tracking) and the <strong>Recruiter
+                                    Panel</strong>.
                             </p>
                             <ul class="text-secondary ps-3 mb-2" style="font-size:0.87rem; line-height:1.85;">
                                 <li>Multi-country deployments via <strong>Bitbucket Pipelines CI/CD</strong>.</li>
@@ -176,9 +531,94 @@
                                 <span class="project-tech-badge">Jira</span>
                             </div>
                         </div>
-                        <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
-                            <a href="https://adventus.io" target="_blank" class="btn btn-gradient btn-sm"><i class="bi bi-globe"></i> Live Site</a>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://adventus.io/" target="_blank" class="btn btn-gradient btn-sm"><i
+                                    class="bi bi-globe"></i> Live Site</a>
+                            <a href="https://app.adventus.io/admin/login" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-shield-lock"></i> Admin Portal</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ===================== PROJECT: AICERTS PARTNER PORTAL — LMS ===================== -->
+                <div class="col-md-6 col-lg-6 project-item animate-on-scroll" data-category="fullstack">
+                    <div class="glass-card d-flex flex-column justify-content-between h-100">
+                        <div>
+                            <div class="project-img-wrapper">
+                                <img src="assets/images/aicerts.svg"
+                                    alt="AiCerts Partner Portal — Learning Management System" class="project-img">
+                                <div class="project-img-overlay">
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="https://partners.aicerts.ai/" target="_blank" class="project-link-btn"
+                                        aria-label="Visit Partner Portal"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://partners.aicerts.ai/login" target="_blank" class="project-link-btn"
+                                        aria-label="Partner Login"><i class="bi bi-shield-lock"></i></a>
+                                </div>
+                            </div>
+
+                            <!-- Tag Badge & Links -->
+                            <div class="mb-2">
+                                <span class="project-tag-badge badge-lms"><i class="bi bi-mortarboard-fill me-1"></i>
+                                    LMS / SAAS — AICERTS (NETCOM LEARNING)</span>
+                                <div class="mt-1 d-flex flex-wrap gap-3 align-items-center">
+                                    <a href="https://partners.aicerts.ai/" target="_blank" rel="noopener noreferrer"
+                                        class="project-domain-link">
+                                        <i class="bi bi-globe me-1"></i>partners.aicerts.ai <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                    <a href="https://partners.aicerts.ai/login" target="_blank"
+                                        rel="noopener noreferrer" class="project-domain-link">
+                                        <i class="bi bi-shield-lock me-1"></i>Partner Login <i
+                                            class="bi bi-box-arrow-up-right ms-1" style="font-size:0.72rem;"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <h3 class="h5 fw-bold mt-2">
+                                <a href="https://partners.aicerts.ai/" target="_blank" rel="noopener noreferrer"
+                                    class="text-decoration-none text-reset text-hover-primary">
+                                    AiCerts Partner Portal — Learning Management System <i
+                                        class="bi bi-box-arrow-up-right ms-1"
+                                        style="font-size:0.8rem; color:var(--accent-primary);"></i>
+                                </a>
+                            </h3>
+                            <p class="text-secondary" style="font-size:0.9rem;">
+                                Built a Learning Management System (LMS) partner portal for AiCerts, in partnership with
+                                Netcom Learning, live at partners.aicerts.ai. Developed the platform end-to-end with a
+                                React.js frontend and Laravel backend, deployed on AWS, giving AiCerts' partner network
+                                a dedicated portal to manage certifications and training programs.
+                            </p>
+                            <ul class="text-secondary ps-3 mb-2" style="font-size:0.87rem; line-height:1.85;">
+                                <li>Built the full partner portal from the ground up: <strong>React.js frontend</strong>
+                                    + <strong>Laravel backend</strong></li>
+                                <li>Designed partner onboarding and account management flows</li>
+                                <li>Implemented course and certification tracking for partner organizations</li>
+                                <li>Deployed and hosted the platform on <strong>AWS</strong></li>
+                                <li>Delivered as a production system live at <strong>partners.aicerts.ai</strong></li>
+                            </ul>
+                            <div class="project-tech-list">
+                                <span class="project-tech-badge">React.js</span>
+                                <span class="project-tech-badge">Laravel</span>
+                                <span class="project-tech-badge">PHP</span>
+                                <span class="project-tech-badge">AWS</span>
+                                <span class="project-tech-badge">MySQL</span>
+                                <span class="project-tech-badge">REST API</span>
+                                <span class="project-tech-badge">LMS Platform</span>
+                                <span class="project-tech-badge">Certification Engine</span>
+                            </div>
+                        </div>
+                        <div class="d-flex flex-wrap gap-2 mt-3">
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://partners.aicerts.ai/" target="_blank" class="btn btn-gradient btn-sm"><i
+                                    class="bi bi-globe me-1"></i> Visit Live Site</a>
+                            <a href="https://partners.aicerts.ai/login" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-box-arrow-in-right me-1"></i>
+                                Partner Login</a>
                         </div>
                     </div>
                 </div>
@@ -188,15 +628,22 @@
                     <div class="glass-card d-flex flex-column justify-content-between h-100">
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/partner.svg" alt="Restaurant Portal & Management System" class="project-img">
+                                <img src="assets/images/partner.svg" alt="Restaurant Portal & Management System" <img
+                                    src="assets/images/restaurant.svg" alt="Restaurant Portal & Management System"
+                                    class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i
+                                            class="bi bi-link-45deg"></i></a>
                                 </div>
                             </div>
                             <h3 class="h5 fw-bold mt-3">Restaurant Portal &amp; Management</h3>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Full-featured restaurant management system with RBAC (Admin / Manager / Waiter roles). Integrated Peach Payment gateway for web and Flutter mobile. Comprehensive REST APIs for ordering, table management, and billing.
+                                Full-featured restaurant management system with RBAC (Admin / Manager / Waiter roles).
+                                Integrated Peach Payment gateway for web and Flutter mobile. Comprehensive REST APIs for
+                                ordering, table management, and billing.
                             </p>
                             <div class="project-tech-list">
                                 <span class="project-tech-badge">PHP Yii2</span>
@@ -208,7 +655,8 @@
                             </div>
                         </div>
                         <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
                             <a href="#" class="btn btn-gradient btn-sm">Live Demo</a>
                         </div>
                     </div>
@@ -219,15 +667,22 @@
                     <div class="glass-card d-flex flex-column justify-content-between h-100">
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/inventory.svg" alt="11Store Multi-vendor E-Commerce Platform" class="project-img">
+                                <img src="assets/images/inventory.svg" alt="11Store Multi-vendor E-Commerce Platform"
+                                    <img src="assets/images/ecommerce.svg"
+                                    alt="11Store Multi-vendor E-Commerce Platform" class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i
+                                            class="bi bi-link-45deg"></i></a>
                                 </div>
                             </div>
                             <h3 class="h5 fw-bold mt-3">11Store — Multi-Vendor E-Commerce</h3>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Multi-vendor e-commerce platform with Vendor / Admin / User role separation. Complete modules for product listings, cart, orders, and vendor management. Full Flutter mobile REST API suite.
+                                Multi-vendor e-commerce platform with Vendor / Admin / User role separation. Complete
+                                modules for product listings, cart, orders, and vendor management. Full Flutter mobile
+                                REST API suite.
                             </p>
                             <div class="project-tech-list">
                                 <span class="project-tech-badge">PHP Yii2</span>
@@ -238,7 +693,8 @@
                             </div>
                         </div>
                         <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
                             <a href="#" class="btn btn-gradient btn-sm">Live Demo</a>
                         </div>
                     </div>
@@ -249,15 +705,22 @@
                     <div class="glass-card d-flex flex-column justify-content-between h-100">
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/devops-infra.svg" alt="Cloudora Backup SaaS Cloud Architecture" class="project-img">
+                                <img src="assets/images/devops-infra.svg" alt="Cloudora Backup SaaS Cloud Architecture"
+                                    <img src="assets/images/cloudora.svg" alt="Cloudora Backup SaaS Cloud Architecture"
+                                    class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i
+                                            class="bi bi-link-45deg"></i></a>
                                 </div>
                             </div>
                             <h3 class="h5 fw-bold mt-3">Cloudora — Backup SaaS</h3>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Cloud-hosted SaaS with Cloudflare CDN + Backblaze backup. AWS infrastructure (EC2, S3, RDS/MySQL) managed with GitHub Actions CI/CD. Subscription plan management with automated upgrade flows.
+                                Cloud-hosted SaaS with Cloudflare CDN + Backblaze backup. AWS infrastructure (EC2, S3,
+                                RDS/MySQL) managed with GitHub Actions CI/CD. Subscription plan management with
+                                automated upgrade flows.
                             </p>
                             <div class="project-tech-list">
                                 <span class="project-tech-badge">PHP Yii2</span>
@@ -268,7 +731,8 @@
                             </div>
                         </div>
                         <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
                             <a href="#" class="btn btn-gradient btn-sm">Live Demo</a>
                         </div>
                     </div>
@@ -279,15 +743,21 @@
                     <div class="glass-card d-flex flex-column justify-content-between h-100">
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/inventory.svg" alt="Filament Inventory Manager System" class="project-img">
+                                <img src="assets/images/inventory.svg" alt="Filament Inventory Manager System" <img
+                                    src="assets/images/warehouse.svg" alt="Filament Inventory Manager System"
+                                    class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i
+                                            class="bi bi-link-45deg"></i></a>
                                 </div>
                             </div>
                             <h3 class="h5 fw-bold mt-3">Filament Inventory Manager</h3>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Role-based inventory management system (Admin / Manager / Staff) with stock tracking, audit logs, and Filament Shield permissions. Fully containerized with Docker.
+                                Role-based inventory management system (Admin / Manager / Staff) with stock tracking,
+                                audit logs, and Filament Shield permissions. Fully containerized with Docker.
                             </p>
                             <div class="project-tech-list">
                                 <span class="project-tech-badge">Laravel</span>
@@ -298,7 +768,8 @@
                             </div>
                         </div>
                         <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
                             <a href="#" class="btn btn-gradient btn-sm">Live Demo</a>
                         </div>
                     </div>
@@ -309,15 +780,22 @@
                     <div class="glass-card d-flex flex-column justify-content-between h-100">
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/partner.svg" alt="Online Education Platform onlineclass.live" class="project-img">
+                                <img src="assets/images/partner.svg" alt="Online Education Platform onlineclass.live"
+                                    <img src="assets/images/elearning.svg"
+                                    alt="Online Education Platform onlineclass.live" class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i
+                                            class="bi bi-link-45deg"></i></a>
                                 </div>
                             </div>
                             <h3 class="h5 fw-bold mt-3">Online Education Platform</h3>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Full-featured e-learning platform (onlineclass.live) with user registration, course management, live video streaming, and Razorpay &amp; Stripe payment gateway integration for secure course enrollments.
+                                Full-featured e-learning platform (onlineclass.live) with user registration, course
+                                management, live video streaming, and Razorpay &amp; Stripe payment gateway integration
+                                for secure course enrollments.
                             </p>
                             <div class="project-tech-list">
                                 <span class="project-tech-badge">PHP Laravel</span>
@@ -328,7 +806,8 @@
                             </div>
                         </div>
                         <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Source</a>
                             <a href="#" class="btn btn-gradient btn-sm">Live Demo</a>
                         </div>
                     </div>
@@ -339,15 +818,21 @@
                     <div class="glass-card d-flex flex-column justify-content-between h-100">
                         <div>
                             <div class="project-img-wrapper">
-                                <img src="assets/images/devops-infra.svg" alt="3-Tier AWS Architecture" class="project-img">
+                                <img src="assets/images/devops-infra.svg" alt="3-Tier AWS Architecture" <img
+                                    src="assets/images/aws-3tier.svg" alt="3-Tier AWS Architecture" class="project-img">
                                 <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
+                                    <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                        class="project-link-btn" aria-label="View Source Code"><i
+                                            class="bi bi-github"></i></a>
+                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i
+                                            class="bi bi-link-45deg"></i></a>
                                 </div>
                             </div>
                             <h3 class="h5 fw-bold mt-3">3-Tier AWS Deployment</h3>
                             <p class="text-secondary" style="font-size:0.9rem;">
-                                Architected and deployed a highly available, scalable 3-tier application on AWS. Utilizing VPCs, public/private subnets, application load balancers, and auto-scaling groups for a React.js frontend, Java backend, and PostgreSQL database.
+                                Architected and deployed a highly available, scalable 3-tier application on AWS.
+                                Utilizing VPCs, public/private subnets, application load balancers, and auto-scaling
+                                groups for a React.js frontend, Java backend, and PostgreSQL database.
                             </p>
                             <div class="project-tech-list">
                                 <span class="project-tech-badge">AWS VPC/EC2</span>
@@ -358,36 +843,8 @@
                             </div>
                         </div>
                         <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Architecture</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ===================== PROJECT 9: ERP SYSTEM DEPLOYMENT ===================== -->
-                <div class="col-md-6 col-lg-4 project-item animate-on-scroll" data-category="devops fullstack">
-                    <div class="glass-card d-flex flex-column justify-content-between h-100">
-                        <div>
-                            <div class="project-img-wrapper">
-                                <img src="assets/images/devops-infra.svg" alt="ERP Docker AWS Deployment" class="project-img">
-                                <div class="project-img-overlay">
-                                    <a href="https://github.com/shriramkumar010-byte" target="_blank" class="project-link-btn" aria-label="View Source Code"><i class="bi bi-github"></i></a>
-                                    <a href="#" class="project-link-btn" aria-label="View Live Demo"><i class="bi bi-link-45deg"></i></a>
-                                </div>
-                            </div>
-                            <h3 class="h5 fw-bold mt-3">ERP System on AWS &amp; Docker</h3>
-                            <p class="text-secondary" style="font-size:0.9rem;">
-                                Complete end-to-end deployment of an Enterprise Resource Planning (ERP) system. Containerized the Java Spring Boot backend and React.js frontend using Docker, orchestrated on AWS ECS with a managed MySQL RDS database.
-                            </p>
-                            <div class="project-tech-list">
-                                <span class="project-tech-badge">AWS ECS/RDS</span>
-                                <span class="project-tech-badge">Docker</span>
-                                <span class="project-tech-badge">Java Spring Boot</span>
-                                <span class="project-tech-badge">React.js</span>
-                                <span class="project-tech-badge">MySQL</span>
-                            </div>
-                        </div>
-                        <div class="d-flex gap-3 mt-3">
-                            <a href="https://github.com/shriramkumar010-byte" target="_blank" class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Config</a>
+                            <a href="https://github.com/shriramkumar010-byte" target="_blank"
+                                class="btn btn-outline-custom btn-sm"><i class="bi bi-github"></i> Architecture</a>
                         </div>
                     </div>
                 </div>
@@ -407,12 +864,16 @@
                         <span class="code-symbol">&lt;</span>Shriram Kumar<span class="code-symbol">/&gt;</span>
                     </a>
                     <p class="text-secondary max-width-sm mb-4">
-                        Building scalable software solutions and automating infrastructure through modern development and DevOps practices.
+                        Architecting scalable SaaS platforms and enterprise systems, and leading their cloud
+                        infrastructure through modern DevOps practices.
                     </p>
                     <div class="footer-social-links">
-                        <a href="https://github.com/shriramkumar010-byte" target="_blank" class="social-btn" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                        <a href="https://www.linkedin.com/in/shriram-kumar010/" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                        <a href="mailto:shriramkumar010@gmail.com" class="social-btn" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                        <a href="https://github.com/shriramkumar010-byte" target="_blank" class="social-btn"
+                            aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/shriram-kumar010/" target="_blank" class="social-btn"
+                            aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="mailto:shriramkumar010@gmail.com" class="social-btn" aria-label="Email"><i
+                                class="bi bi-envelope-fill"></i></a>
                     </div>
                 </div>
 
@@ -442,7 +903,7 @@
             <!-- Copyright -->
             <div class="border-top border-color pt-4 text-center">
                 <p class="mb-0 text-muted" style="font-size: 0.9rem;">
-                    &copy; 2026 Shriram Kumar. All Rights Reserved.
+                    &copy; <span id="currentYear"></span> Shriram Kumar. All Rights Reserved.
                 </p>
             </div>
         </div>
@@ -450,8 +911,8 @@
 
     <!-- Floating Back to Top Button -->
     <button id="backToTop" class="back-to-top" aria-label="Back to top">
-    <i class="bi bi-arrow-up-short"></i>
-  </button>
+        <i class="bi bi-arrow-up-short"></i>
+    </button>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/main.js"></script>

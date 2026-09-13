@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="ecomBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="ecomAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="cartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="400" height="250" rx="16" fill="url(#ecomBg)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="2" />
+
+  <!-- E-Commerce Storefront & Vendor Hub Layout -->
+  <g transform="translate(35, 30)">
+    <!-- Main Window -->
+    <rect width="330" height="160" rx="10" fill="#0b1120" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+    
+    <!-- Top Nav Bar -->
+    <rect width="330" height="26" rx="10" fill="#1e293b" />
+    <circle cx="16" cy="13" r="4" fill="#ef4444" />
+    <circle cx="28" cy="13" r="4" fill="#eab308" />
+    <circle cx="40" cy="13" r="4" fill="#22c55e" />
+    <rect x="65" y="7" width="160" height="12" rx="3" fill="#0f172a" />
+    <text x="145" y="16" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="600">11Store Marketplace Hub</text>
+
+    <!-- Shopping Cart Icon (Top Right) -->
+    <g transform="translate(295, 5)">
+      <circle cx="10" cy="8" r="8" fill="url(#cartGrad)" />
+      <path d="M 6,6 L 8,6 L 10,11 L 14,11 L 15,8 L 9,8" stroke="#ffffff" stroke-width="1" fill="none" />
+      <circle cx="10" cy="13" r="1" fill="#ffffff" />
+      <circle cx="13" cy="13" r="1" fill="#ffffff" />
+    </g>
+
+    <!-- Vendor Column (Left) -->
+    <g transform="translate(15, 38)">
+      <rect width="90" height="108" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      <text x="10" y="16" fill="#38bdf8" font-size="8" font-family="'Inter', sans-serif" font-weight="700">VENDOR PORTAL</text>
+      
+      <!-- Vendor 1 -->
+      <rect x="8" y="24" width="74" height="22" rx="4" fill="#0f172a" stroke="rgba(14, 165, 233, 0.2)" />
+      <circle cx="19" cy="35" r="5" fill="#0ea5e9" />
+      <text x="30" y="38" fill="#e2e8f0" font-size="7" font-family="'Inter', sans-serif">TechZone</text>
+
+      <!-- Vendor 2 -->
+      <rect x="8" y="50" width="74" height="22" rx="4" fill="#0f172a" stroke="rgba(255, 255, 255, 0.05)" />
+      <circle cx="19" cy="61" r="5" fill="#8b5cf6" />
+      <text x="30" y="64" fill="#e2e8f0" font-size="7" font-family="'Inter', sans-serif">FashionHub</text>
+
+      <!-- Vendor 3 -->
+      <rect x="8" y="76" width="74" height="22" rx="4" fill="#0f172a" stroke="rgba(255, 255, 255, 0.05)" />
+      <circle cx="19" cy="87" r="5" fill="#10b981" />
+      <text x="30" y="90" fill="#e2e8f0" font-size="7" font-family="'Inter', sans-serif">FreshMart</text>
+    </g>
+
+    <!-- Product Grid & Checkout Flow (Right) -->
+    <g transform="translate(115, 38)">
+      <!-- Product Card 1 -->
+      <g transform="translate(0, 0)">
+        <rect width="95" height="108" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+        <rect x="10" y="10" width="75" height="42" rx="4" fill="#0f172a" />
+        <!-- Package icon -->
+        <rect x="35" y="20" width="25" height="20" rx="2" fill="url(#ecomAccent)" />
+        <line x1="35" y1="30" x2="60" y2="30" stroke="#ffffff" stroke-width="1" />
+        <line x1="47.5" y1="20" x2="47.5" y2="40" stroke="#ffffff" stroke-width="1" />
+        
+        <rect x="10" y="60" width="60" height="6" rx="2" fill="#ffffff" opacity="0.8" />
+        <rect x="10" y="71" width="40" height="5" rx="2" fill="#64748b" />
+        <rect x="10" y="84" width="75" height="16" rx="3" fill="#0ea5e9" />
+        <text x="47.5" y="95" fill="#ffffff" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="700">Add to Cart</text>
+      </g>
+
+      <!-- Product Card 2 -->
+      <g transform="translate(105, 0)">
+        <rect width="95" height="108" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+        <rect x="10" y="10" width="75" height="42" rx="4" fill="#0f172a" />
+        <!-- Shopping bag icon -->
+        <path d="M 40,25 L 40,40 L 55,40 L 55,25 Z" fill="#6366f1" />
+        <path d="M 43,25 C 43,20 52,20 52,25" stroke="#ffffff" stroke-width="1.5" fill="none" />
+        
+        <rect x="10" y="60" width="65" height="6" rx="2" fill="#ffffff" opacity="0.8" />
+        <rect x="10" y="71" width="35" height="5" rx="2" fill="#64748b" />
+        <rect x="10" y="84" width="75" height="16" rx="3" fill="#10b981" />
+        <text x="47.5" y="95" fill="#ffffff" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="700">In Stock • ₹999</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Title -->
+  <text x="200" y="222" fill="#cbd5e1" font-size="12" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="700" letter-spacing="0.08em">MULTI-VENDOR E-COMMERCE PLATFORM</text>
+</svg>
+

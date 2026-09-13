@@ -35,7 +35,20 @@ document.addEventListener('DOMContentLoaded', () => {
   if (document.getElementById('blogSearch')) {
     initBlogSearch();
   }
+
+  // 9. Dynamic Copyright Year
+  initDynamicYear();
 });
+
+/**
+ * Dynamic Copyright Year
+ */
+function initDynamicYear() {
+  const currentYear = new Date().getFullYear();
+  document.querySelectorAll('#currentYear, .current-year').forEach(el => {
+    el.textContent = currentYear;
+  });
+}
 
 /**
  * Blog Search Functionality
@@ -43,28 +56,44 @@ document.addEventListener('DOMContentLoaded', () => {
 function initBlogSearch() {
   const searchInput = document.getElementById('blogSearch');
   const blogCards = document.querySelectorAll('.col-lg-9 .blog-card');
-  
+
   if (!searchInput || blogCards.length === 0) return;
 
-  searchInput.addEventListener('input', (e) => {
-    const searchTerm = e.target.value.toLowerCase().trim();
-
+  const performFilter = (searchTerm) => {
+    searchTerm = searchTerm.toLowerCase().trim();
     blogCards.forEach(card => {
       const title = card.querySelector('.blog-card-title')?.textContent.toLowerCase() || '';
       const excerpt = card.querySelector('.blog-card-excerpt')?.textContent.toLowerCase() || '';
       const tags = card.querySelector('.blog-meta')?.textContent.toLowerCase() || '';
-      
+
       const textToSearch = title + " " + excerpt + " " + tags;
-      const isMatch = textToSearch.includes(searchTerm);
-      
+      const isMatch = !searchTerm || textToSearch.includes(searchTerm);
+
       // Hide either the grid column or the card itself
-      const wrapper = card.parentElement.classList.contains('col-md-6') ? card.parentElement : card;
-      
+      const wrapper = card.closest('.col-md-6, .col-xl-4') || card;
+
       if (isMatch) {
         wrapper.style.display = '';
       } else {
         wrapper.style.display = 'none';
       }
+    });
+  };
+
+  searchInput.addEventListener('input', (e) => {
+    performFilter(e.target.value);
+  });
+
+  // Support clicking on category links and popular tags to instantly filter
+  document.querySelectorAll('.blog-cat-link, .tag-cloud-item').forEach(item => {
+    item.addEventListener('click', (e) => {
+      e.preventDefault();
+      const text = item.querySelector('span:first-child')
+        ? item.querySelector('span:first-child').textContent.replace(/[^\w\s&]/gi, '').trim()
+        : item.textContent.trim();
+      searchInput.value = text;
+      performFilter(text);
+      searchInput.focus();
     });
   });
 }
@@ -73,15 +102,19 @@ function initBlogSearch() {
  * Theme Manager
  */
 function initTheme() {
+  // Enforce light theme as default
+  document.documentElement.setAttribute('data-bs-theme', 'light');
+  localStorage.setItem('theme', 'light');
+
   const themeToggle = document.getElementById('themeToggle');
   const htmlElement = document.documentElement;
-  
+
   // Theme Toggle Button click handler
   if (themeToggle) {
     themeToggle.addEventListener('click', () => {
       const currentTheme = htmlElement.getAttribute('data-bs-theme');
       const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
-      
+
       setTheme(newTheme);
     });
   }
@@ -90,7 +123,7 @@ function initTheme() {
 function setTheme(theme) {
   const htmlElement = document.documentElement;
   const themeToggle = document.getElementById('themeToggle');
-  
+
   htmlElement.setAttribute('data-bs-theme', theme);
   localStorage.setItem('theme', theme);
 
@@ -104,11 +137,10 @@ function setTheme(theme) {
   }
 }
 
-// Immediate theme applying (called inside inline script to prevent white flash, 
-// and re-verified on DOMContentLoaded)
+// Immediate theme applying (Default Light Theme)
 (function applySavedTheme() {
-  const savedTheme = localStorage.getItem('theme') || 'dark';
-  document.documentElement.setAttribute('data-bs-theme', savedTheme);
+  document.documentElement.setAttribute('data-bs-theme', 'light');
+  localStorage.setItem('theme', 'light');
 })();
 
 /**
@@ -117,7 +149,7 @@ function setTheme(theme) {
 function highlightCurrentPage() {
   const currentPath = window.location.pathname;
   const navLinks = document.querySelectorAll('.navbar-nav .nav-link');
-  
+
   // Get filename from path
   const pageName = currentPath.substring(currentPath.lastIndexOf('/') + 1) || 'index.html';
 
@@ -174,24 +206,34 @@ function initScrollEvents() {
  */
 function initScrollAnimations() {
   const animElements = document.querySelectorAll('.animate-on-scroll');
-  
+
+  // Immediately animate elements that are already visible in viewport on load
+  animElements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight && rect.bottom > 0) {
+      el.classList.add('animated');
+    }
+  });
+
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           entry.target.classList.add('animated');
-          // Unobserve once animation is run
           observer.unobserve(entry.target);
         }
       });
     }, {
-      threshold: 0.15,
-      rootMargin: '0px 0px -50px 0px'
+      threshold: 0.05,
+      rootMargin: '0px 0px 50px 0px'
     });
 
-    animElements.forEach(el => observer.observe(el));
+    animElements.forEach(el => {
+      if (!el.classList.contains('animated')) {
+        observer.observe(el);
+      }
+    });
   } else {
-    // Fallback if IntersectionObserver is not supported
     animElements.forEach(el => el.classList.add('animated'));
   }
 }
@@ -201,6 +243,15 @@ function initScrollAnimations() {
  */
 function initSkillsAnimation() {
   const progressBars = document.querySelectorAll('.progress-bar-fill');
+
+  const animateBarsInContainer = (container) => {
+    container.querySelectorAll('.progress-bar-fill').forEach(bar => {
+      const targetWidth = bar.getAttribute('data-width');
+      if (targetWidth) {
+        bar.style.width = targetWidth;
+      }
+    });
+  };
 
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver((entries) => {
@@ -222,6 +273,17 @@ function initSkillsAnimation() {
       bar.style.width = bar.getAttribute('data-width');
     });
   }
+
+  // Ensure bars animate when switching Bootstrap tabs
+  document.querySelectorAll('button[data-bs-toggle="tab"]').forEach(tabBtn => {
+    tabBtn.addEventListener('shown.bs.tab', (e) => {
+      const targetSelector = e.target.getAttribute('data-bs-target');
+      if (targetSelector) {
+        const pane = document.querySelector(targetSelector);
+        if (pane) animateBarsInContainer(pane);
+      }
+    });
+  });
 }
 
 /**
@@ -266,7 +328,7 @@ function initProjectFilters() {
 function initContactFormValidation() {
   const form = document.getElementById('contactForm');
   const alertContainer = document.getElementById('alertContainer');
-  
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     e.stopPropagation();
@@ -288,11 +350,11 @@ function initContactFormValidation() {
       try {
         // Collect form data
         const formData = new FormData(form);
-        
+
         // Send to FormSubmit API (AJAX)
         const response = await fetch("https://formsubmit.co/ajax/shriramkumar010@gmail.com", {
           method: "POST",
-          headers: { 
+          headers: {
             'Accept': 'application/json'
           },
           body: formData
@@ -343,7 +405,7 @@ function showSuccessFeedback() {
       </div>
     `;
     alertContainer.innerHTML = alertHtml;
-    
+
     // Auto-dismiss alert after 5 seconds
     setTimeout(() => {
       const alertEl = alertContainer.querySelector('.alert');

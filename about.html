@@ -1,43 +1,47 @@
 <!DOCTYPE html>
-<html lang="en" data-bs-theme="dark">
+<html lang="en" data-bs-theme="light">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me | Shriram Kumar</title>
-    <meta name="description" content="Professional introduction, career goals, education, and career timeline of Shriram Kumar — Software Developer & DevOps Engineer.">
-    <meta name="keywords" content="Shriram Kumar, Software Engineer, Cloud Architect, DevOps Engineer, Career Timeline, PM Wani Developer">
+    <meta name="description"
+        content="Professional introduction, career goals, education, and career timeline of Shriram Kumar — Software Developer & DevOps Engineer.">
+    <meta name="keywords"
+        content="Shriram Kumar, Software Engineer, Cloud Architect, DevOps Engineer, Career Timeline, PM Wani Developer">
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="About Me | Shriram Kumar">
-    <meta property="og:description" content="Read about Shriram Kumar's professional goals, technical expertise, and career timeline in web engineering and cloud deployments.">
+    <meta property="og:description"
+        content="Read about Shriram Kumar's professional goals, technical expertise, and career timeline in web engineering and cloud deployments.">
     <meta property="og:image" content="assets/images/profile.jpg">
 
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>⚡</text></svg>">
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2280%22>⚡</text></svg>">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
     <link href="assets/css/style.css" rel="stylesheet">
     <script>
-        (function() {
-            const savedTheme = localStorage.getItem('theme') || 'dark';
-            document.documentElement.setAttribute('data-bs-theme', savedTheme);
+        (function () {
+            document.documentElement.setAttribute('data-bs-theme', 'light');
         })();
     </script>
 
     <style>
         /* ── About Page Specific Overrides ── */
-        
+
         .about-text-content {
             font-size: 1.05rem;
             line-height: 1.8;
             color: var(--text-secondary);
         }
-        
+
         .about-text-content strong {
             color: var(--text-primary);
         }
+
         /* Goals Grid */
-        
+
         .goal-card {
             background: var(--bg-body);
             border: 1px solid var(--border-color);
@@ -48,13 +52,13 @@
             gap: 1rem;
             transition: all 0.3s ease;
         }
-        
+
         .goal-card:hover {
             border-color: var(--accent-primary);
             transform: translateY(-3px);
             box-shadow: 0 4px 15px rgba(14, 165, 233, 0.1);
         }
-        
+
         .goal-icon {
             width: 44px;
             height: 44px;
@@ -67,16 +71,18 @@
             font-size: 1.3rem;
             flex-shrink: 0;
         }
+
         /* Profile Summary Layout */
-        
+
         .profile-summary-box {
             border-left: 4px solid var(--accent-primary);
             padding: 1.5rem 1.5rem 1.5rem 2rem;
             background: linear-gradient(90deg, rgba(14, 165, 233, 0.05) 0%, transparent 100%);
             border-radius: 0 var(--border-radius-sm) var(--border-radius-sm) 0;
         }
+
         /* Edu Card */
-        
+
         .edu-item {
             padding-bottom: 1.5rem;
             margin-bottom: 1.5rem;
@@ -84,13 +90,13 @@
             display: flex;
             gap: 1.25rem;
         }
-        
+
         .edu-item:last-child {
             border-bottom: none;
             margin-bottom: 0;
             padding-bottom: 0;
         }
-        
+
         .edu-icon {
             width: 48px;
             height: 48px;
@@ -104,8 +110,9 @@
             font-size: 1.3rem;
             flex-shrink: 0;
         }
+
         /* Mini Stat Badges */
-        
+
         .mini-stat {
             display: inline-flex;
             align-items: center;
@@ -118,7 +125,7 @@
             font-weight: 600;
             color: var(--text-primary);
         }
-        
+
         .mini-stat i {
             color: var(--accent-primary);
             font-size: 1rem;
@@ -140,9 +147,10 @@
             <a class="navbar-brand" href="index.html">
                 <span class="code-symbol">&lt;</span>Shriram Kumar<span class="code-symbol">/&gt;</span>
             </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-auto align-items-center">
                     <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
@@ -153,11 +161,13 @@
                     <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
                     <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <!-- Theme Toggle commented out: Light theme only
                     <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
                         <button class="theme-toggle-btn" id="themeToggle" aria-label="Toggle theme">
-              <i class="bi bi-sun-fill"></i>
-            </button>
+               <i class="bi bi-sun-fill"></i>
+             </button>
                     </li>
+                    -->
                 </ul>
             </div>
         </div>
@@ -169,7 +179,8 @@
             <div class="section-title-wrapper animate-on-scroll">
                 <span class="section-subtitle">GET TO KNOW ME</span>
                 <h1 class="section-title">About Shriram Kumar</h1>
-                <p class="section-desc">A deep dive into my professional journey, technical expertise, and passion for building scalable software systems.</p>
+                <p class="section-desc">A deep dive into my professional journey, technical expertise, and passion for
+                    building scalable software systems.</p>
             </div>
         </div>
     </section>
@@ -183,24 +194,33 @@
                     <div class="glass-card h-100">
                         <h2 class="h3 fw-bold mb-4 text-gradient">Career Overview</h2>
                         <div class="about-text-content mb-4">
-                            I am a results-driven <strong>Full Stack Developer &amp; DevOps Engineer</strong> with over 4 years of professional experience architecting scalable SaaS applications, RESTful APIs, and automated CI/CD pipelines.
+                            I am a results-driven <strong>Full Stack Developer &amp; DevOps Engineer</strong> with over
+                            4 years of professional experience architecting scalable SaaS applications, enterprise ERP
+                            platforms, RESTful APIs, and automated CI/CD pipelines.
                         </div>
 
                         <div class="profile-summary-box mb-4">
                             <p class="mb-0 text-secondary" style="font-size: 0.95rem; line-height: 1.7;">
-                                My technical journey has been defined by building high-impact systems—from developing the nationwide <strong>Government PM Wani public Wi-Fi platform</strong> to engineering multi-tenant global student recruitment SaaS
-                                architectures. I specialize in PHP, Laravel, Vue.js, MySQL, Docker, and AWS deployments.
+                                My technical journey has been defined by building high-impact systems — from developing
+                                the nationwide <strong>Government PM Wani public Wi-Fi platform</strong>, to
+                                engineering multi-tenant global student recruitment SaaS architectures, to currently
+                                leading the architecture migration of an enterprise ERP platform. I specialize in
+                                React.js, PHP, Laravel, Vue.js, MySQL, Docker, and AWS deployments, with additional
+                                experience across Flutter and React Native for mobile.
                             </p>
                         </div>
 
                         <div class="about-text-content mb-4">
-                            I thrive on reducing operational overhead by scripting robust CI/CD workflows (GitHub Actions, Bitbucket Pipelines) and designing cloud environments that guarantee high availability, strict security, and zero-downtime scalability.
+                            I thrive on reducing operational overhead by scripting robust CI/CD workflows (GitHub
+                            Actions, Bitbucket Pipelines) and designing cloud environments that guarantee high
+                            availability, strict security, and zero-downtime scalability.
                         </div>
 
                         <div class="d-flex flex-wrap gap-3 mt-4">
                             <div class="mini-stat"><i class="bi bi-briefcase-fill"></i> 4+ Years Experience</div>
                             <div class="mini-stat"><i class="bi bi-shield-fill-check"></i> Govt. Platform Engineer</div>
                             <div class="mini-stat"><i class="bi bi-cloud-check-fill"></i> AWS Certified</div>
+                            <div class="mini-stat"><i class="bi bi-diagram-3-fill"></i> Architecture Lead</div>
                         </div>
                     </div>
                 </div>
@@ -210,7 +230,8 @@
                     <div class="glass-card h-100">
                         <h2 class="h3 fw-bold mb-4 text-gradient">Professional Values</h2>
                         <p class="text-secondary mb-4" style="font-size: 0.9rem;">
-                            My mission is to construct resilient architectures that solve complex industry problems while adhering to strict deployment standards.
+                            My mission is to construct resilient architectures that solve complex industry problems
+                            while adhering to strict deployment standards.
                         </p>
 
                         <div class="d-flex flex-column gap-3">
@@ -219,7 +240,8 @@
                                 <div class="goal-icon"><i class="bi bi-cpu-fill"></i></div>
                                 <div>
                                     <h3 class="h6 mb-1 fw-bold text-white">Continuous Automation</h3>
-                                    <p class="mb-0 text-muted" style="font-size: 0.8rem; line-height: 1.5;">Striving for 100% automated CI/CD builds, testing, and zero-downtime deployments.</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.8rem; line-height: 1.5;">Striving for
+                                        100% automated CI/CD builds, testing, and zero-downtime deployments.</p>
                                 </div>
                             </div>
 
@@ -228,7 +250,9 @@
                                 <div class="goal-icon"><i class="bi bi-code-slash"></i></div>
                                 <div>
                                     <h3 class="h6 mb-1 fw-bold text-white">Clean Architecture</h3>
-                                    <p class="mb-0 text-muted" style="font-size: 0.8rem; line-height: 1.5;">Strict adherence to SOLID principles, Design Patterns, and modular multi-tenant systems.</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.8rem; line-height: 1.5;">Strict
+                                        adherence to SOLID principles, Design Patterns, and modular multi-tenant
+                                        systems.</p>
                                 </div>
                             </div>
 
@@ -237,7 +261,9 @@
                                 <div class="goal-icon"><i class="bi bi-cloud-arrow-up-fill"></i></div>
                                 <div>
                                     <h3 class="h6 mb-1 fw-bold text-white">Cloud Resilience</h3>
-                                    <p class="mb-0 text-muted" style="font-size: 0.8rem; line-height: 1.5;">Leveraging Terraform and Docker to deploy secure, highly available multi-cloud architectures.</p>
+                                    <p class="mb-0 text-muted" style="font-size: 0.8rem; line-height: 1.5;">Leveraging
+                                        Terraform and Docker to deploy secure, highly available multi-cloud
+                                        architectures.</p>
                                 </div>
                             </div>
                         </div>
@@ -258,14 +284,30 @@
                         <h2 class="h3 fw-bold mb-5 text-gradient">Career Journey</h2>
 
                         <div class="timeline">
+                            <!-- Job: MBS Formulation -->
+                            <div class="timeline-item">
+                                <div class="timeline-marker"></div>
+                                <div class="timeline-date mb-1">Aug 2026 – Present</div>
+                                <h3 class="timeline-title h5 fw-bold mb-1">Lead Developer — Accutech ERP Architecture
+                                    and Software Developer</h3>
+                                <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">MBS Formulation</p>
+                                <p class="text-secondary" style="font-size: 0.88rem; line-height: 1.6;">
+                                    Leading the architecture migration of Accutech ERP, an enterprise SaaS platform, to
+                                    React.js and Laravel with a modular, module-based architecture.
+                                </p>
+                            </div>
+
                             <!-- Job 1 -->
                             <div class="timeline-item">
                                 <div class="timeline-marker"></div>
-                                <div class="timeline-date mb-1">Dec 2025 - Present</div>
+                                <div class="timeline-date mb-1">Dec 2025 – May 2026</div>
                                 <h3 class="timeline-title h5 fw-bold mb-1">Software Developer</h3>
-                                <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">ToXSL Technologies</p>
+                                <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">ToXSL Technologies
+                                </p>
                                 <p class="text-secondary" style="font-size: 0.88rem; line-height: 1.6;">
-                                    Architect scalable applications using PHP Yii2. Manage AWS infrastructure, Cloudflare CDN integration, and automate deployment workflows with GitHub Actions CI/CD.
+                                    Architect scalable applications using PHP Yii2. Manage AWS infrastructure,
+                                    Cloudflare CDN integration, and automate deployment workflows with GitHub Actions
+                                    CI/CD.
                                 </p>
                             </div>
 
@@ -276,7 +318,8 @@
                                 <h3 class="timeline-title h5 fw-bold mb-1">Full Stack Developer</h3>
                                 <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">Adventus.io</p>
                                 <p class="text-secondary" style="font-size: 0.88rem; line-height: 1.6;">
-                                    Engineered large-scale multi-tenant student recruitment SaaS using Laravel, Vue.js, and MySQL. Deployed multi-country updates via Bitbucket Pipelines.
+                                    Engineered large-scale multi-tenant student recruitment SaaS using Laravel, Vue.js,
+                                    and MySQL. Deployed multi-country updates via Bitbucket Pipelines.
                                 </p>
                             </div>
 
@@ -285,9 +328,12 @@
                                 <div class="timeline-marker"></div>
                                 <div class="timeline-date mb-1">Jul 2023 - Apr 2025</div>
                                 <h3 class="timeline-title h5 fw-bold mb-1">Software Developer</h3>
-                                <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">Nevrio Technology Services</p>
+                                <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">Nevrio Technology
+                                    Services</p>
                                 <p class="text-secondary" style="font-size: 0.88rem; line-height: 1.6;">
-                                    Developed the government-backed public Wi-Fi <strong>PM Wani</strong> captive portal (Laravel, React.js, Docker). Built real-time node monitoring dashboards, user portals, and Razorpay billing systems.
+                                    Developed the government-backed public Wi-Fi <strong>PM Wani</strong> captive portal
+                                    (Laravel, React.js, Docker). Built real-time node monitoring dashboards, user
+                                    portals, and Razorpay billing systems.
                                 </p>
                             </div>
 
@@ -296,9 +342,11 @@
                                 <div class="timeline-marker"></div>
                                 <div class="timeline-date mb-1">Jun 2022 - Jun 2023</div>
                                 <h3 class="timeline-title h5 fw-bold mb-1">Junior Software Developer</h3>
-                                <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">Baseline IT Development</p>
+                                <p class="text-primary fw-semibold mb-2" style="font-size: 0.9rem;">Baseline IT
+                                    Development</p>
                                 <p class="text-secondary" style="font-size: 0.88rem; line-height: 1.6;">
-                                    Created <em>onlineclass.live</em> platform using PHP Laravel. Integrated Razorpay &amp; Stripe gateways, and implemented database query optimizations.
+                                    Created <em>onlineclass.live</em> platform using PHP Laravel. Integrated Razorpay
+                                    &amp; Stripe gateways, and implemented database query optimizations.
                                 </p>
                             </div>
                         </div>
@@ -317,8 +365,11 @@
                                 <div class="edu-icon"><i class="bi bi-mortarboard-fill"></i></div>
                                 <div>
                                     <h4 class="h5 fw-bold mb-1 text-white">B.Tech in Electrical Engineering</h4>
-                                    <p class="text-primary mb-2" style="font-size: 0.85rem; font-weight: 600;">Punjab Technical University (PTU) &nbsp;|&nbsp; 2018 - 2022</p>
-                                    <p class="text-secondary mb-0" style="font-size: 0.85rem; line-height: 1.6;">Focused on instrumentation control, power networks, advanced mathematics, and software engineering modules.</p>
+                                    <p class="text-primary mb-2" style="font-size: 0.85rem; font-weight: 600;">Punjab
+                                        Technical University (PTU) &nbsp;|&nbsp; 2018 - 2022</p>
+                                    <p class="text-secondary mb-0" style="font-size: 0.85rem; line-height: 1.6;">Focused
+                                        on instrumentation control, power networks, advanced mathematics, and software
+                                        engineering modules.</p>
                                 </div>
                             </div>
 
@@ -327,8 +378,11 @@
                                 <div class="edu-icon"><i class="bi bi-journal-bookmark-fill"></i></div>
                                 <div>
                                     <h4 class="h5 fw-bold mb-1 text-white">Intermediate (12th Science)</h4>
-                                    <p class="text-primary mb-2" style="font-size: 0.85rem; font-weight: 600;">V M Inter College, Gopalganj &nbsp;|&nbsp; 2016 - 2018</p>
-                                    <p class="text-secondary mb-0" style="font-size: 0.85rem; line-height: 1.6;">Completed higher secondary academic education focusing on Mathematics, Physics, and Chemistry (PCM).</p>
+                                    <p class="text-primary mb-2" style="font-size: 0.85rem; font-weight: 600;">V M Inter
+                                        College, Gopalganj &nbsp;|&nbsp; 2016 - 2018</p>
+                                    <p class="text-secondary mb-0" style="font-size: 0.85rem; line-height: 1.6;">
+                                        Completed higher secondary academic education focusing on Mathematics, Physics,
+                                        and Chemistry (PCM).</p>
                                 </div>
                             </div>
                         </div>
@@ -336,22 +390,28 @@
                         <!-- CTA Box -->
                         <div class="mt-4 pt-4 border-top border-color">
                             <div class="d-flex align-items-center gap-3 mb-3">
-                                <div style="width: 50px; height: 50px; border-radius: 50%; overflow: hidden; border: 2px solid var(--accent-primary);">
-                                    <img src="assets/images/profile.jpg" alt="Shriram Kumar" style="width: 100%; height: 100%; object-fit: cover;">
+                                <div
+                                    style="width: 50px; height: 50px; border-radius: 50%; overflow: hidden; border: 2px solid var(--accent-primary);">
+                                    <img src="assets/images/profile.jpg" alt="Shriram Kumar"
+                                        style="width: 100%; height: 100%; object-fit: cover; object-position: center top;">
                                 </div>
                                 <div>
-                                    <h2 class="h5 fw-bold mb-0 text-white">Looking to hire a Cloud &amp; Backend Specialist?</h2>
-                                    <p class="text-muted mb-0" style="font-size: 0.8rem;">Let's build scalable solutions together.</p>
+                                    <h2 class="h5 fw-bold mb-0 text-white">Looking to hire a Cloud &amp; Backend
+                                        Specialist?</h2>
+                                    <p class="text-muted mb-0" style="font-size: 0.8rem;">Let's build scalable solutions
+                                        together.</p>
                                 </div>
                             </div>
                             <p class="text-secondary text-sm mb-4">
-                                I am ready to bring modern web development, robust API architecture, and CI/CD DevOps automation to your team.
+                                I am ready to bring modern web development, robust API architecture, and CI/CD DevOps
+                                automation to your team.
                             </p>
                             <div class="d-flex flex-wrap gap-3">
                                 <a href="contact.html" class="btn btn-gradient d-inline-flex align-items-center gap-2">
                                     <i class="bi bi-chat-text-fill"></i> Get in Touch
                                 </a>
-                                <a href="resume.html" class="btn btn-outline-custom d-inline-flex align-items-center gap-2">
+                                <a href="resume.html"
+                                    class="btn btn-outline-custom d-inline-flex align-items-center gap-2">
                                     <i class="bi bi-file-earmark-text-fill"></i> View Full Resume
                                 </a>
                             </div>
@@ -373,12 +433,16 @@
                         <span class="code-symbol">&lt;</span>Shriram Kumar<span class="code-symbol">/&gt;</span>
                     </a>
                     <p class="text-secondary max-width-sm mb-4">
-                        Building scalable software solutions and automating infrastructure through modern development and DevOps practices.
+                        Architecting scalable SaaS platforms and enterprise systems, and leading their cloud
+                        infrastructure through modern DevOps practices.
                     </p>
                     <div class="footer-social-links">
-                        <a href="https://github.com/shriramkumar010-byte" target="_blank" class="social-btn" aria-label="GitHub"><i class="bi bi-github"></i></a>
-                        <a href="https://www.linkedin.com/in/shriram-kumar010/" target="_blank" class="social-btn" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
-                        <a href="mailto:shriramkumar010@gmail.com" class="social-btn" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+                        <a href="https://github.com/shriramkumar010-byte" target="_blank" class="social-btn"
+                            aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/shriram-kumar010/" target="_blank" class="social-btn"
+                            aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="mailto:shriramkumar010@gmail.com" class="social-btn" aria-label="Email"><i
+                                class="bi bi-envelope-fill"></i></a>
                     </div>
                 </div>
                 <!-- Quick Links -->
@@ -405,7 +469,7 @@
             <!-- Copyright -->
             <div class="border-top border-color pt-4 text-center">
                 <p class="mb-0 text-muted" style="font-size: 0.9rem;">
-                    &copy; 2026 Shriram Kumar. All Rights Reserved.
+                    &copy; <span id="currentYear"></span> Shriram Kumar. All Rights Reserved.
                 </p>
             </div>
         </div>
@@ -413,8 +477,8 @@
 
     <!-- Floating Back to Top Button -->
     <button id="backToTop" class="back-to-top" aria-label="Back to top">
-    <i class="bi bi-arrow-up-short"></i>
-  </button>
+        <i class="bi bi-arrow-up-short"></i>
+    </button>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/main.js"></script>

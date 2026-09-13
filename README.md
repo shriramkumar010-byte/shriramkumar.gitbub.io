@@ -164,4 +164,4 @@ AWS, Docker, Kubernetes, Terraform, Jenkins
 
 ---
 
-### "Building scalable software solutions and automating infrastructure through modern development and DevOps practices."
+### "Architecting scalable SaaS platforms and enterprise systems, and leading their cloud infrastructure through modern DevOps practices."
