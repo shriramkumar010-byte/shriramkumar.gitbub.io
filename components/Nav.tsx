@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { me } from "@/lib/data";
+import ResumeLink from "@/components/ResumeLink";
 
 export const SECTIONS = [
   ["home", "Home"],
@@ -121,7 +121,7 @@ export default function Nav() {
             </a>
           ))}
         </nav>
-        <a href={me.resume} download className="btn btn-small nav-resume">Resume</a>
+        <ResumeLink className="btn btn-small nav-resume">Resume</ResumeLink>
         <button type="button" className="menu-btn" aria-expanded={open} aria-controls="menu" onClick={() => setOpen(!open)}>
           <span className="menu-now">{SECTIONS.find(([id]) => id === active)?.[1]}</span>
           <span className="menu-icon" aria-hidden="true" />

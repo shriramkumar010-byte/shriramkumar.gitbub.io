@@ -1,5 +1,6 @@
 import ContactForm from "@/components/ContactForm";
 import Posts from "@/components/Posts";
+import ResumeLink from "@/components/ResumeLink";
 import TechSphere from "@/components/TechSphere";
 import { jobs, me, projects, services, skills, type Project } from "@/lib/data";
 import type { Metadata } from "next";
@@ -64,7 +65,7 @@ export default function Home() {
               </p>
               <div className="buttons">
                 <a href="#projects" className="btn">View projects</a>
-                <a href={me.resume} download className="btn btn-line">Download resume</a>
+                <ResumeLink className="btn btn-line">Download resume</ResumeLink>
               </div>
               <div className="links">
                 <a href={`mailto:${me.email}`}>{me.email}</a>

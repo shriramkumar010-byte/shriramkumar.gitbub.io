@@ -54,7 +54,10 @@ Experience बदलनी हो तो `lib/content.json` और PDF बदल
 - [x] Contact form Web3Forms से mail भेजता है; key `lib/data.ts` में है (यह public key है)
 - [x] Speed: पीछे की live 3D galaxy हटाई। साइट दिखाने के लिए `npm run build` फिर `npm start`; `npm run dev` धीमा है, सिर्फ बदलाव करते समय चलाएँ
 - [x] SEO: title, description, sharing image (`public/og.jpg`), sitemap, robots, Google के लिए structured data (`components/StructuredData.tsx`)। Lighthouse (local): SEO, Accessibility, Best Practices 100; mobile speed 81 से 94, desktop 100
-- [ ] Live करना, उसके बाद Google Search Console में sitemap जमा करना
+- [x] Live किया (11 Dec 2026), CI/CD के साथ
+- [x] नया resume (12 Dec 2026) लगाया। Download करने पर file का नाम उस दिन की तारीख के साथ आता है, जैसे `Shriram_Kumar_Resume_12-12-2026.pdf` (`components/ResumeLink.tsx`)
+- [ ] GitHub Pages Source को GitHub Actions करना
+- [ ] Google Search Console में sitemap जमा करना
 
 ## Shriram से पूछना बाकी है
 
@@ -65,3 +68,4 @@ Experience बदलनी हो तो `lib/content.json` और PDF बदल
 5. **Blog:** cards के पीछे पूरे लेख नहीं हैं।
 6. **Project screenshots:** live websites के home page से 11 Dec 2026 को लिए गए। Websites बदलें तो दोबारा लें।
 7. **हटाए गए buttons:** "Live Demo" (कहीं नहीं जाते थे) और "Source" (सिर्फ GitHub profile खोलते थे)। असली links मिलें तो `lib/content.json` में जोड़ें।
+8. **srmkr.com:** नए resume में website `srmkr.com` लिखी है, पर site अभी `shriramkumar010-byte.github.io` पर है। Domain जोड़ना है तो `lib/data.ts` का `site` और GitHub Pages में custom domain बदलें।
