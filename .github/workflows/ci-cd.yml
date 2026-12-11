@@ -2,6 +2,7 @@ name: Test, build and release
 
 # Every push and pull request is tested. Only main is published:
 #   test -> build -> deploy (GitHub Pages) -> release (GitHub Releases)
+#                 -> deploy-server (srmkr.com, over SSH)
 on:
   push:
     branches: [main]
@@ -79,6 +80,34 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v5
+
+  # Copies the built site to the srmkr.com server over SSH.
+  # Needs repo secrets SERVER_HOST, SERVER_USER, SERVER_SSH_KEY and the repo variable DEPLOY_PATH.
+  deploy-server:
+    name: Deploy to srmkr.com
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: deploy-server
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+      - run: mkdir out && unzip -q site.zip -d out
+      - name: Copy the site to the server
+        env:
+          HOST: ${{ secrets.SERVER_HOST }}
+          USER: ${{ secrets.SERVER_USER }}
+          KEY: ${{ secrets.SERVER_SSH_KEY }}
+          DEPLOY_PATH: ${{ vars.DEPLOY_PATH }}
+        run: |
+          # Stop before rsync --delete if a setting is missing, so nothing on the server is removed by mistake
+          for v in HOST USER KEY DEPLOY_PATH; do [ -n "${!v}" ] || { echo "Missing setting: $v"; exit 1; }; done
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "$HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          rsync -az --delete -e "ssh -i ~/.ssh/deploy_key" out/ "$USER@$HOST:$DEPLOY_PATH/"
 
   release:
     name: Release
