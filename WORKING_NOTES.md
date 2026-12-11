@@ -68,4 +68,4 @@ Experience बदलनी हो तो `lib/content.json` और PDF बदल
 5. **Blog:** cards के पीछे पूरे लेख नहीं हैं।
 6. **Project screenshots:** live websites के home page से 11 Dec 2026 को लिए गए। Websites बदलें तो दोबारा लें।
 7. **हटाए गए buttons:** "Live Demo" (कहीं नहीं जाते थे) और "Source" (सिर्फ GitHub profile खोलते थे)। असली links मिलें तो `lib/content.json` में जोड़ें।
-8. **srmkr.com:** नए resume में website `srmkr.com` लिखी है, पर site अभी `shriramkumar010-byte.github.io` पर है। Domain जोड़ना है तो `lib/data.ts` का `site` और GitHub Pages में custom domain बदलें।
+8. **srmkr.com:** site का असली address अब `srmkr.com` है (`lib/data.ts` का `site`)। Canonical, sitemap और WhatsApp/LinkedIn preview इसी पर जाते हैं। GitHub Pages वाली copy सिर्फ backup है।

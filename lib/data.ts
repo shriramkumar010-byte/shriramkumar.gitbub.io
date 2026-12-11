@@ -27,5 +27,5 @@ export const me = {
   resume: "/assets/resume/Shriram_Kumar_Resume.pdf",
   /** Access key from web3forms.com for the contact form. It is made to be public. */
   web3formsKey: "0c555603-d048-4d72-a9e2-a50795138284",
-  site: "https://shriramkumar010-byte.github.io",
+  site: "https://srmkr.com",
 };
