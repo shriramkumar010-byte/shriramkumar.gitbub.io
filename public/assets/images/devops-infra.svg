@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rectGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="pipelineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Card -->
+  <rect width="400" height="250" rx="16" fill="url(#rectGrad)" stroke="rgba(255, 255, 255, 0.05)" stroke-width="2" />
+  
+  <!-- Connecting Pipeline Tube -->
+  <path d="M 50,110 L 350,110" stroke="url(#pipelineGrad)" stroke-width="6" fill="none" />
+  
+  <!-- Node 1: Jenkins / Code (Left) -->
+  <g transform="translate(50, 110)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#0ea5e9" stroke-width="3" />
+    <!-- Jenkins-like figure outline or gears -->
+    <path d="M -10,-8 L 10,-8 L 12,5 L -12,5 Z" fill="#64748b" />
+    <circle cx="0" cy="-12" r="5" fill="#f8fafc" />
+    <path d="M -8,5 L 8,5 L 10,12 L -10,12 Z" fill="#475569" />
+    <!-- Label -->
+    <text x="0" y="38" fill="#0ea5e9" font-size="10" font-family="'Outfit', sans-serif" text-anchor="middle" font-weight="bold">BUILD</text>
+  </g>
+
+  <!-- Node 2: Docker Container (Middle-Left) -->
+  <g transform="translate(145, 110)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#38bdf8" stroke-width="3" />
+    <!-- Docker box/whale outline -->
+    <rect x="-10" y="-8" width="20" height="16" fill="#38bdf8" rx="2" />
+    <rect x="-6" y="-14" width="12" height="4" fill="#38bdf8" rx="1" />
+    <!-- Label -->
+    <text x="0" y="38" fill="#38bdf8" font-size="10" font-family="'Outfit', sans-serif" text-anchor="middle" font-weight="bold">DOCKER</text>
+  </g>
+
+  <!-- Node 3: Kubernetes Orchestration (Middle-Right) -->
+  <g transform="translate(240, 110)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#8b5cf6" stroke-width="3" />
+    <!-- K8s Heptagon shape -->
+    <polygon points="0,-14 12,-8 12,8 0,14 -12,8 -12,-8" fill="none" stroke="#8b5cf6" stroke-width="2.5" />
+    <circle cx="0" cy="0" r="4" fill="#8b5cf6" />
+    <!-- Label -->
+    <text x="0" y="38" fill="#8b5cf6" font-size="10" font-family="'Outfit', sans-serif" text-anchor="middle" font-weight="bold">K8S</text>
+  </g>
+
+  <!-- Node 4: AWS Cloud (Right) -->
+  <g transform="translate(335, 110)">
+    <circle cx="0" cy="0" r="24" fill="#0f172a" stroke="#22c55e" stroke-width="3" />
+    <!-- AWS Cloud representation -->
+    <path d="M-10,4 A8,8 0 0,1 -6,-10 A10,10 0 0,1 8,-10 A8,8 0 0,1 10,4 Z" fill="none" stroke="#22c55e" stroke-width="2" />
+    <!-- Label -->
+    <text x="0" y="38" fill="#22c55e" font-size="10" font-family="'Outfit', sans-serif" text-anchor="middle" font-weight="bold">AWS</text>
+  </g>
+
+  <text x="200" y="215" fill="#94a3b8" font-size="14" font-family="'Outfit', sans-serif" text-anchor="middle" font-weight="600">INFRASTRUCTURE AS CODE &amp; CI/CD</text>
+</svg>

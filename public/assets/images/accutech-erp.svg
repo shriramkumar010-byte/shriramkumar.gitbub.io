@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="accBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="60%" stop-color="#0d1527" />
+      <stop offset="100%" stop-color="#131e36" />
+    </linearGradient>
+
+    <!-- Cyan Accent Gradient -->
+    <linearGradient id="accCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <!-- Purple Gradient (Migration / Lead) -->
+    <linearGradient id="accPurple" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+
+    <!-- Amber AWS Gradient -->
+    <linearGradient id="accAmber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="accGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="400" height="250" rx="12" fill="url(#accBg)" stroke="rgba(255,255,255,0.07)" stroke-width="1.5"/>
+
+  <!-- Subtle Architecture Grid Lines -->
+  <g opacity="0.12" stroke="#38bdf8" stroke-width="0.8">
+    <line x1="25" y1="40" x2="375" y2="40" stroke-dasharray="3,6"/>
+    <line x1="25" y1="85" x2="375" y2="85" stroke-dasharray="3,6"/>
+    <line x1="25" y1="130" x2="375" y2="130" stroke-dasharray="3,6"/>
+    <line x1="25" y1="175" x2="375" y2="175" stroke-dasharray="3,6"/>
+    <line x1="25" y1="220" x2="375" y2="220" stroke-dasharray="3,6"/>
+    <line x1="80" y1="20" x2="80" y2="230" stroke-dasharray="3,6"/>
+    <line x1="160" y1="20" x2="160" y2="230" stroke-dasharray="3,6"/>
+    <line x1="240" y1="20" x2="240" y2="230" stroke-dasharray="3,6"/>
+    <line x1="320" y1="20" x2="320" y2="230" stroke-dasharray="3,6"/>
+  </g>
+
+  <!-- Decorative ambient lighting -->
+  <circle cx="100" cy="115" r="70" fill="#8b5cf6" opacity="0.06" filter="url(#softGlow)"/>
+  <circle cx="300" cy="115" r="70" fill="#0ea5e9" opacity="0.07" filter="url(#softGlow)"/>
+
+  <!-- ================= LEFT: MODULAR ERP BLOCKS ================= -->
+  <g transform="translate(30, 48)">
+    <!-- Header Label -->
+    <text x="0" y="0" font-family="'Outfit', 'Inter', sans-serif" font-size="9" font-weight="700" fill="#94a3b8" letter-spacing="1.2">ENTERPRISE ERP MODULES</text>
+
+    <!-- Connector Bus lines -->
+    <path d="M 52,42 L 80,42 L 80,82 L 52,82 M 80,62 L 132,62" fill="none" stroke="rgba(139, 92, 246, 0.4)" stroke-width="1.5" stroke-dasharray="3,3"/>
+
+    <!-- Module 1: Core Sourcing & Shopping -->
+    <g transform="translate(0, 16)">
+      <rect width="56" height="34" rx="5" fill="rgba(15, 23, 42, 0.9)" stroke="rgba(139, 92, 246, 0.6)" stroke-width="1.2"/>
+      <!-- Icon: Shopping Bag / Box -->
+      <path d="M 12,12 L 12,24 L 24,24 L 24,12 Z M 15,12 C 15,9 21,9 21,12" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
+      <text x="29" y="18" font-family="'Inter', sans-serif" font-size="6.5" font-weight="600" fill="#e2e8f0">Sourcing</text>
+      <text x="29" y="26" font-family="'Inter', sans-serif" font-size="5.5" fill="#94a3b8">&amp; Shopping</text>
+    </g>
+
+    <!-- Module 2: Rate Reporting -->
+    <g transform="translate(0, 58)">
+      <rect width="56" height="34" rx="5" fill="rgba(15, 23, 42, 0.9)" stroke="rgba(14, 165, 233, 0.6)" stroke-width="1.2"/>
+      <!-- Icon: Bar Chart -->
+      <path d="M 13,24 L 13,18 M 17,24 L 17,14 M 21,24 L 21,10 M 25,24 L 25,16" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round"/>
+      <text x="29" y="18" font-family="'Inter', sans-serif" font-size="6.5" font-weight="600" fill="#e2e8f0">Product</text>
+      <text x="29" y="26" font-family="'Inter', sans-serif" font-size="5.5" fill="#94a3b8">Rate Report</text>
+    </g>
+
+    <!-- Module 3: Meta Ads Integration -->
+    <g transform="translate(68, 16)">
+      <rect width="56" height="34" rx="5" fill="rgba(15, 23, 42, 0.9)" stroke="rgba(14, 165, 233, 0.6)" stroke-width="1.2"/>
+      <!-- Icon: Target / Campaign -->
+      <circle cx="18" cy="20" r="7" fill="none" stroke="#38bdf8" stroke-width="1.2"/>
+      <circle cx="18" cy="20" r="3" fill="#38bdf8"/>
+      <text x="29" y="18" font-family="'Inter', sans-serif" font-size="6.5" font-weight="600" fill="#e2e8f0">Meta Ads</text>
+      <text x="29" y="26" font-family="'Inter', sans-serif" font-size="5.5" fill="#94a3b8">Campaigns</text>
+    </g>
+
+    <!-- Module 4: Central ERP Core -->
+    <g transform="translate(68, 58)">
+      <rect width="56" height="34" rx="5" fill="rgba(15, 23, 42, 0.9)" stroke="rgba(139, 92, 246, 0.6)" stroke-width="1.2"/>
+      <!-- Icon: Database / Modules -->
+      <path d="M 13,13 C 13,11 23,11 23,13 C 23,15 13,15 13,13 Z M 13,17 C 13,19 23,19 23,17 M 13,21 C 13,23 23,23 23,21" fill="none" stroke="#a78bfa" stroke-width="1.2"/>
+      <text x="29" y="18" font-family="'Inter', sans-serif" font-size="6.5" font-weight="600" fill="#e2e8f0">MBS Core</text>
+      <text x="29" y="26" font-family="'Inter', sans-serif" font-size="5.5" fill="#94a3b8">ERP Engine</text>
+    </g>
+  </g>
+
+  <!-- ================= CENTER: ARCHITECTURE ENGINE & MIGRATION VECTOR ================= -->
+  <g transform="translate(195, 115)">
+    <!-- Migration Connection Flow -->
+    <path d="M -30,0 L 25,0" fill="none" stroke="url(#accPurple)" stroke-width="2" stroke-dasharray="4,4"/>
+    
+    <!-- Central Gear (Backend / System Architecture) -->
+    <g filter="url(#accGlow)">
+      <circle cx="-3" cy="0" r="22" fill="#0f172a" stroke="url(#accPurple)" stroke-width="1.8"/>
+      <!-- Cog teeth -->
+      <path d="M -3,-26 L -3,-22 M -3,22 L -3,26 M -26,-3 L -22,-3 M 22,-3 L 26,-3 M -19,-19 L -16,-16 M 16,16 L 19,19 M -19,19 L -16,16 M 16,-16 L 19,-19" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round"/>
+      <circle cx="-3" cy="0" r="13" fill="rgba(139,92,246,0.15)" stroke="#a855f7" stroke-width="1.2"/>
+      <circle cx="-3" cy="0" r="6" fill="#8b5cf6"/>
+    </g>
+
+    <!-- Migration Flow Arrow -->
+    <polygon points="26,-6 35,0 26,6" fill="#38bdf8" filter="url(#accGlow)"/>
+    <text x="-3" y="36" text-anchor="middle" font-family="'Outfit', sans-serif" font-size="7.5" font-weight="700" fill="#c4b5fd" letter-spacing="0.8">ARCHITECTURAL LEAD</text>
+  </g>
+
+  <!-- ================= RIGHT: MODERN TECH STACK CLUSTER ================= -->
+  <g transform="translate(258, 48)">
+    <text x="30" y="0" font-family="'Outfit', 'Inter', sans-serif" font-size="9" font-weight="700" fill="#38bdf8" letter-spacing="1.2">TARGET MODERN STACK</text>
+
+    <!-- Container Card for Stack Cluster -->
+    <rect x="0" y="14" width="124" height="82" rx="8" fill="rgba(15, 23, 42, 0.8)" stroke="rgba(14, 165, 233, 0.4)" stroke-width="1.2"/>
+
+    <!-- 1. React.js Atom (Frontend) -->
+    <g transform="translate(32, 42)">
+      <ellipse cx="0" cy="0" rx="14" ry="5.5" fill="none" stroke="#38bdf8" stroke-width="1.2" transform="rotate(0)"/>
+      <ellipse cx="0" cy="0" rx="14" ry="5.5" fill="none" stroke="#38bdf8" stroke-width="1.2" transform="rotate(60)"/>
+      <ellipse cx="0" cy="0" rx="14" ry="5.5" fill="none" stroke="#38bdf8" stroke-width="1.2" transform="rotate(120)"/>
+      <circle cx="0" cy="0" r="2.5" fill="#38bdf8" filter="url(#accGlow)"/>
+      <text x="0" y="21" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#f8fafc">React.js</text>
+      <text x="0" y="28" text-anchor="middle" font-family="'Inter', sans-serif" font-size="5" fill="#94a3b8">Modular UI</text>
+    </g>
+
+    <!-- 2. Docker + AWS Deployment (Backend / Cloud) -->
+    <g transform="translate(90, 42)">
+      <!-- Docker Cube / Container -->
+      <rect x="-11" y="-12" width="22" height="15" rx="3" fill="rgba(14, 165, 233, 0.15)" stroke="#0284c7" stroke-width="1.2"/>
+      <line x1="-11" y1="-5" x2="11" y2="-5" stroke="#0284c7" stroke-width="1"/>
+      <line x1="-3" y1="-12" x2="-3" y2="3" stroke="#0284c7" stroke-width="1"/>
+      <line x1="4" y1="-12" x2="4" y2="3" stroke="#0284c7" stroke-width="1"/>
+      <!-- AWS Cloud outline -->
+      <path d="M -8,9 C -10,9 -11,7 -10,5 C -9,4 -7,4 -6,5 C -5,2 0,2 1,5 C 3,4 5,6 4,8 C 5,9 4,10 2,10 L -8,10 Z" fill="none" stroke="url(#accAmber)" stroke-width="1.2" filter="url(#accGlow)"/>
+      <text x="0" y="21" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#f8fafc">Docker + AWS</text>
+      <text x="0" y="28" text-anchor="middle" font-family="'Inter', sans-serif" font-size="5" fill="#94a3b8">Cloud Container</text>
+    </g>
+
+    <!-- Small Laravel API badge in Stack container -->
+    <g transform="translate(62, 83)">
+      <rect x="-42" y="-6" width="84" height="13" rx="3" fill="rgba(239, 68, 68, 0.12)" stroke="rgba(239, 68, 68, 0.4)" stroke-width="0.8"/>
+      <text x="0" y="3" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6.5" font-weight="600" fill="#fca5a5">Laravel REST API Architecture</text>
+    </g>
+  </g>
+
+  <!-- ================= BOTTOM STATUS BAR ================= -->
+  <g transform="translate(30, 205)">
+    <!-- Circuit connection trace -->
+    <line x1="0" y1="0" x2="340" y2="0" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="2.5" fill="#8b5cf6"/>
+    <circle cx="340" cy="0" r="2.5" fill="#38bdf8"/>
+
+    <!-- Bottom summary pills -->
+    <g transform="translate(0, 10)">
+      <text x="0" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#94a3b8">PLATFORM:</text>
+      <text x="46" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="600" fill="#f8fafc">Accutech ERP (MBS Formulation)</text>
+    </g>
+    <g transform="translate(200, 10)">
+      <text x="0" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#a78bfa">STATUS:</text>
+      <text x="36" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="600" fill="#38bdf8">Active Technology Migration</text>
+    </g>
+  </g>
+</svg>
+

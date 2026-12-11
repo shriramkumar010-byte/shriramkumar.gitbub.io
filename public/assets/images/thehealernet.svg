@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="hnBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="100%" stop-color="#111c2e" />
+    </linearGradient>
+    <linearGradient id="hnAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="hnGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <linearGradient id="hnPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <filter id="hnGlow">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="250" rx="12" fill="url(#hnBg)" stroke="rgba(255,255,255,0.06)" stroke-width="1.5"/>
+
+  <!-- Subtle grid background lines -->
+  <line x1="20" y1="50" x2="380" y2="50" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <line x1="20" y1="100" x2="380" y2="100" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <line x1="20" y1="150" x2="380" y2="150" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+  <line x1="20" y1="200" x2="380" y2="200" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+
+  <!-- LEFT: Healthcare Motif (Medical Cross + Pulse Ring) -->
+  <g transform="translate(70, 85)">
+    <!-- Pulse Ring -->
+    <circle cx="0" cy="0" r="42" fill="none" stroke="rgba(16,185,129,0.2)" stroke-width="1.5" stroke-dasharray="4,4"/>
+    <circle cx="0" cy="0" r="34" fill="rgba(16,185,129,0.08)" stroke="url(#hnGreen)" stroke-width="1.5" filter="url(#hnGlow)"/>
+    
+    <!-- Medical Cross -->
+    <path d="M -8,-20 L 8,-20 L 8,-8 L 20,-8 L 20,8 L 8,8 L 8,20 L -8,20 L -8,8 L -20,8 L -20,-8 L -8,-8 Z" fill="url(#hnGreen)"/>
+    <!-- ECG Heartbeat line overlay -->
+    <path d="M -26,2 L -14,2 L -8,-5 L -2,9 L 4,-8 L 10,5 L 15,2 L 26,2" fill="none" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.95"/>
+  </g>
+
+  <!-- Location Pin Motif (Floating nearby) -->
+  <g transform="translate(135, 60)">
+    <circle cx="0" cy="0" r="16" fill="rgba(14,165,233,0.12)" stroke="#0ea5e9" stroke-width="1"/>
+    <!-- Pin SVG -->
+    <path d="M 0,-8 C -4.5,-8 -8,-4.5 -8,0 C -8,5 -0,12 0,12 C 0,12 8,5 8,0 C 8,-4.5 4.5,-8 0,-8 Z" fill="#0ea5e9" filter="url(#hnGlow)"/>
+    <circle cx="0" cy="-1" r="2.5" fill="#ffffff"/>
+  </g>
+
+  <!-- WhatsApp Lead Routing Chat Bubble -->
+  <g transform="translate(135, 125)">
+    <rect x="-18" y="-12" width="36" height="24" rx="6" fill="rgba(34,197,94,0.15)" stroke="#22c55e" stroke-width="1"/>
+    <polygon points=" -6,12 -2,12 -8,17" fill="#22c55e"/>
+    <path d="M -10,-4 L 10,-4 M -10,0 L 5,0 M -10,4 L 1,4" stroke="#86efac" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="10" cy="3" r="2" fill="#22c55e" filter="url(#hnGlow)"/>
+  </g>
+
+  <!-- Connecting Data Stream Lines -->
+  <path d="M 120,85 C 150,85 155,55 185,55" fill="none" stroke="rgba(14,165,233,0.5)" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <polygon points="183,52 190,55 183,58" fill="#0ea5e9"/>
+
+  <path d="M 120,85 C 150,85 155,115 185,115" fill="none" stroke="rgba(16,185,129,0.5)" stroke-width="1.5" stroke-dasharray="3,3"/>
+  <polygon points="183,112 190,115 183,118" fill="#10b981"/>
+
+  <!-- RIGHT: Admin Dashboard Mockup Panel -->
+  <g transform="translate(195, 32)">
+    <rect width="180" height="150" rx="8" fill="rgba(15,23,42,0.85)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+    
+    <!-- Top Bar -->
+    <rect width="180" height="22" rx="8" fill="rgba(30,41,59,0.7)"/>
+    <circle cx="12" cy="11" r="3.5" fill="#ef4444"/>
+    <circle cx="22" cy="11" r="3.5" fill="#eab308"/>
+    <circle cx="32" cy="11" r="3.5" fill="#22c55e"/>
+    <text x="105" y="14" text-anchor="middle" font-family="'Inter',sans-serif" font-size="7" fill="#94a3b8" font-weight="600">TheHealerNet · Admin Panel</text>
+
+    <!-- Mini Stat Cards -->
+    <rect x="10" y="30" width="75" height="32" rx="4" fill="rgba(14,165,233,0.1)" stroke="rgba(14,165,233,0.25)" stroke-width="1"/>
+    <text x="16" y="42" font-family="'Inter',sans-serif" font-size="6" fill="#94a3b8">Active Jobs</text>
+    <text x="16" y="55" font-family="'Outfit',sans-serif" font-size="11" fill="#38bdf8" font-weight="700">1,248+</text>
+
+    <rect x="95" y="30" width="75" height="32" rx="4" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.25)" stroke-width="1"/>
+    <text x="101" y="42" font-family="'Inter',sans-serif" font-size="6" fill="#94a3b8">Service Queries</text>
+    <text x="101" y="55" font-family="'Outfit',sans-serif" font-size="11" fill="#34d399" font-weight="700">99.4%</text>
+
+    <!-- Data Rows / Location Management -->
+    <rect x="10" y="70" width="160" height="20" rx="3" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <circle cx="20" cy="80" r="3" fill="#0ea5e9"/>
+    <text x="28" y="83" font-family="'Inter',sans-serif" font-size="6.5" fill="#cbd5e1">Bulk Cities &amp; States Import</text>
+    <rect x="128" y="75" width="36" height="10" rx="2" fill="rgba(16,185,129,0.2)"/>
+    <text x="146" y="82.5" text-anchor="middle" font-family="'Inter',sans-serif" font-size="5.5" fill="#34d399" font-weight="600">PROCESSED</text>
+
+    <rect x="10" y="96" width="160" height="20" rx="3" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    <circle cx="20" cy="106" r="3" fill="#22c55e"/>
+    <text x="28" y="109" font-family="'Inter',sans-serif" font-size="6.5" fill="#cbd5e1">WhatsApp Lead Routing</text>
+    <rect x="128" y="101" width="36" height="10" rx="2" fill="rgba(14,165,233,0.2)"/>
+    <text x="146" y="108.5" text-anchor="middle" font-family="'Inter',sans-serif" font-size="5.5" fill="#38bdf8" font-weight="600">CONNECTED</text>
+
+    <!-- Cloud EC2 Status Bar -->
+    <rect x="10" y="123" width="160" height="18" rx="3" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.2)" stroke-width="1"/>
+    <text x="16" y="135" font-family="'Inter',sans-serif" font-size="6" fill="#fbbf24">☁️ AWS EC2 · GitHub Actions CI/CD</text>
+    <circle cx="160" cy="132" r="3" fill="#22c55e" filter="url(#hnGlow)"/>
+  </g>
+
+  <!-- Bottom Label -->
+  <text x="200" y="228" text-anchor="middle" font-family="'Outfit',sans-serif" font-size="9" fill="#94a3b8" letter-spacing="0.04em">
+    TheHealerNet.in · Healthcare Service Management · React.js · Laravel · AWS EC2
+  </text>
+</svg>
+

@@ -1,0 +1,724 @@
+{
+  "projects": [
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "/assets/projects/adventus.webp",
+      "alt": "Adventus.io website home page",
+      "paragraphs": [
+        "Engineered large-scale multi-tenant SaaS applications for Adventus.io — a global platform connecting students with universities across multiple countries. Built the complete Student Portal (profiles, admission applications, course search, document uploads, real-time application tracking) and the Recruiter Panel."
+      ],
+      "points": [
+        "Multi-country deployments via Bitbucket Pipelines CI/CD.",
+        "RESTful API services consumed by Vue.js frontend.",
+        "Agile/Scrum workflow management on Jira.",
+        "High-performance MySQL query optimization and caching."
+      ],
+      "tech": [
+        "Laravel",
+        "Vue.js",
+        "MySQL",
+        "REST API",
+        "Bitbucket CI/CD",
+        "Multi-tenant SaaS",
+        "Jira"
+      ],
+      "links": [
+        {
+          "label": "Live Site",
+          "href": "https://adventus.io/"
+        },
+        {
+          "label": "Admin Portal",
+          "href": "https://app.adventus.io/admin/login"
+        }
+      ],
+      "name": "Adventus.io",
+      "subtitle": "Global Student Recruitment SaaS"
+    },
+    {
+      "status": "",
+      "categories": [
+        "government",
+        "fullstack"
+      ],
+      "image": "/assets/projects/pmwani.webp",
+      "alt": "PM Wani website home page",
+      "paragraphs": [
+        "Developed a government-initiated project under the PM WANI (Wi-Fi Access Network Interface) scheme aimed at providing affordable public Wi-Fi across India. Built the full-stack platform from scratch using PHP Laravel, with a comprehensive admin control panel, user captive portal, real-time network node monitoring, and integrated payment gateway.",
+        "Successfully delivered a robust, scalable Wi-Fi solution supporting digital inclusion and bridging the digital divide in underserved communities across India."
+      ],
+      "points": [
+        "Admin Panel: Network settings management, user account control, data analytics dashboard, and billing reports.",
+        "Backend Services: Authentication, authorization, and data management using PHP Laravel, Filament, and Laravel Passport (OAuth).",
+        "User Portal: Public-facing captive portal for Wi-Fi service access — built with HTML, CSS, JavaScript, and AJAX.",
+        "Payment Gateway: Secure payment integration for Wi-Fi subscription billing (Razorpay).",
+        "Deployment: Deployed with Docker Compose; multi-environment configuration for staging and production."
+      ],
+      "tech": [
+        "PHP Laravel",
+        "Filament",
+        "Laravel Passport",
+        "OAuth",
+        "MySQL",
+        "JavaScript / AJAX",
+        "Vue.js",
+        "Bootstrap",
+        "Docker",
+        "Razorpay"
+      ],
+      "links": [
+        {
+          "label": "Live Platform",
+          "href": "https://immunitynetworks.com/pmwani.html"
+        }
+      ],
+      "name": "PM Wani",
+      "subtitle": "Public Wi-Fi Platform"
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "/assets/projects/healernet.webp",
+      "alt": "TheHealerNet.in website home page",
+      "paragraphs": [
+        "Delivered a full-stack healthcare service platform end-to-end for a live client, from architecture to production deployment. Built the frontend with the latest React.js and the backend with Laravel, including a custom admin panel to manage jobs, service queries, and structured location data across India."
+      ],
+      "points": [
+        "Admin dashboard for managing jobs and customer queries with status tracking",
+        "Bulk Country / State / City data import for location-based service listings",
+        "WhatsApp-based category management for lead routing and communication",
+        "Provisioned and configured client's AWS cloud infrastructure from scratch",
+        "Hosted on AWS EC2 with server-level monitoring and uptime tracking",
+        "Automated GitHub CI/CD pipeline for build, test, and deployment"
+      ],
+      "tech": [
+        "React.js",
+        "Laravel",
+        "PHP",
+        "AWS EC2",
+        "GitHub CI/CD",
+        "WhatsApp API",
+        "MySQL",
+        "REST API"
+      ],
+      "links": [
+        {
+          "label": "Live Site",
+          "href": "https://thehealernet.in"
+        }
+      ],
+      "name": "TheHealerNet.in",
+      "subtitle": "Healthcare Service Management Platform"
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack",
+        "devops"
+      ],
+      "image": "/assets/projects/colifyd.webp",
+      "alt": "Colifyd.in website home page",
+      "paragraphs": [
+        "Took ownership of the existing Colifyd.in platform to extend it with new business-driven features while managing the underlying cloud infrastructure, without disrupting the live production environment."
+      ],
+      "points": [
+        "Designed and shipped new business feature modules based on evolving requirements",
+        "Ongoing AWS server management — configuration, scaling, and maintenance",
+        "Managed source control and release workflow via GitHub",
+        "Improved release stability through structured branching and deployment practices"
+      ],
+      "tech": [
+        "Full Stack",
+        "PHP",
+        "AWS EC2",
+        "Cloud Infrastructure",
+        "GitHub Workflow",
+        "Branching & Release",
+        "MySQL"
+      ],
+      "links": [
+        {
+          "label": "Live Site",
+          "href": "https://colifyd.in"
+        }
+      ],
+      "name": "Colifyd.in",
+      "subtitle": "Platform Enhancement & Infrastructure Management"
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "/assets/projects/aicerts.webp",
+      "alt": "AiCerts Partner Portal website home page",
+      "paragraphs": [
+        "Built a Learning Management System (LMS) partner portal for AiCerts, in partnership with Netcom Learning, live at partners.aicerts.ai. Developed the platform end-to-end with a React.js frontend and Laravel backend, deployed on AWS, giving AiCerts' partner network a dedicated portal to manage certifications and training programs."
+      ],
+      "points": [
+        "Built the full partner portal from the ground up: React.js frontend + Laravel backend",
+        "Designed partner onboarding and account management flows",
+        "Implemented course and certification tracking for partner organizations",
+        "Deployed and hosted the platform on AWS",
+        "Delivered as a production system live at partners.aicerts.ai"
+      ],
+      "tech": [
+        "React.js",
+        "Laravel",
+        "PHP",
+        "AWS",
+        "MySQL",
+        "REST API",
+        "LMS Platform",
+        "Certification Engine"
+      ],
+      "links": [
+        {
+          "label": "Visit Live Site",
+          "href": "https://partners.aicerts.ai/"
+        },
+        {
+          "label": "Partner Login",
+          "href": "https://partners.aicerts.ai/login"
+        }
+      ],
+      "name": "AiCerts Partner Portal",
+      "subtitle": "Learning Management System"
+    },
+    {
+      "status": "In progress",
+      "categories": [
+        "fullstack",
+        "devops"
+      ],
+      "image": "/assets/projects/accutech.webp",
+      "alt": "Accutech ERP website home page",
+      "paragraphs": [
+        "Accutech ERP is a market-facing enterprise SaaS platform built for MBS Formulation — grown beyond a traditional internal ERP into a broader commercial system used across the current market. Extended the platform with company sourcing, personal shopping, product rate reporting, and Meta Ads integration, among other modules. Currently leading the full technology migration of Accutech ERP to a modern stack — owning the architecture, backend, and API layer end-to-end."
+      ],
+      "points": [
+        "Extended core ERP with market-facing modules: company sourcing, personal shopping, product rate reporting, Meta Ads integration",
+        "Leading the platform's migration to React.js (frontend) + Laravel (backend)",
+        "Redesigning the system with a modular, module-based architecture for scalability",
+        "Containerizing services with Docker and deploying on AWS",
+        "Acting as lead architect — owning system design and building all module-level REST APIs consumed by the React frontend",
+        "Coordinating the migration across frontend and backend teams"
+      ],
+      "tech": [
+        "React.js",
+        "Laravel",
+        "PHP",
+        "Docker",
+        "AWS",
+        "REST APIs",
+        "Modular Arch",
+        "MySQL"
+      ],
+      "links": [
+        {
+          "label": "Live Platform",
+          "href": "https://accutecherp.com/"
+        }
+      ],
+      "name": "Accutech ERP",
+      "subtitle": "Enterprise SaaS Platform & Technology Migration"
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "",
+      "alt": "",
+      "paragraphs": [
+        "Built and extended the backend for Colifyd's Android team app using native PHP, adding critical trust and finance features to support field operations, and designed the admin panel's access control system from the ground up."
+      ],
+      "points": [
+        "Implemented Aadhaar-based identity verification for team member onboarding",
+        "Added and revamped the in-app wallet / balance system",
+        "Integrated a payment gateway for in-app transactions",
+        "Built a role- and permission-based admin login system (RBAC) for the admin panel",
+        "Delivered ongoing feature updates alongside the core Android app team"
+      ],
+      "tech": [
+        "Native PHP",
+        "Android REST API",
+        "Aadhaar Verification",
+        "Wallet System",
+        "Payment Gateway",
+        "RBAC Admin",
+        "MySQL"
+      ],
+      "links": [
+        {
+          "label": "Google Play",
+          "href": "https://play.google.com/store/search?q=colifyd+team&c=apps"
+        }
+      ],
+      "name": "Colifyd Team App",
+      "subtitle": "Android Application with Native PHP Backend"
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "",
+      "alt": "",
+      "paragraphs": [
+        "Full-featured restaurant management system with RBAC (Admin / Manager / Waiter roles). Integrated Peach Payment gateway for web and Flutter mobile. Comprehensive REST APIs for ordering, table management, and billing."
+      ],
+      "points": [],
+      "tech": [
+        "PHP Yii2",
+        "MySQL",
+        "Peach Payments",
+        "REST API",
+        "Flutter",
+        "RBAC"
+      ],
+      "links": [],
+      "name": "Restaurant Portal & Management",
+      "subtitle": ""
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "",
+      "alt": "",
+      "paragraphs": [
+        "Multi-vendor e-commerce platform with Vendor / Admin / User role separation. Complete modules for product listings, cart, orders, and vendor management. Full Flutter mobile REST API suite."
+      ],
+      "points": [],
+      "tech": [
+        "PHP Yii2",
+        "MySQL",
+        "REST API",
+        "Flutter",
+        "RBAC"
+      ],
+      "links": [],
+      "name": "11Store",
+      "subtitle": "Multi-Vendor E-Commerce"
+    },
+    {
+      "status": "",
+      "categories": [
+        "devops"
+      ],
+      "image": "",
+      "alt": "",
+      "paragraphs": [
+        "Cloud-hosted SaaS with Cloudflare CDN + Backblaze backup. AWS infrastructure (EC2, S3, RDS/MySQL) managed with GitHub Actions CI/CD. Subscription plan management with automated upgrade flows."
+      ],
+      "points": [],
+      "tech": [
+        "PHP Yii2",
+        "AWS EC2/S3/RDS",
+        "Cloudflare",
+        "Backblaze",
+        "GitHub Actions"
+      ],
+      "links": [],
+      "name": "Cloudora",
+      "subtitle": "Backup SaaS"
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "",
+      "alt": "",
+      "paragraphs": [
+        "Role-based inventory management system (Admin / Manager / Staff) with stock tracking, audit logs, and Filament Shield permissions. Fully containerized with Docker."
+      ],
+      "points": [],
+      "tech": [
+        "Laravel",
+        "Filament",
+        "MySQL",
+        "Docker",
+        "RBAC"
+      ],
+      "links": [],
+      "name": "Filament Inventory Manager",
+      "subtitle": ""
+    },
+    {
+      "status": "",
+      "categories": [
+        "fullstack"
+      ],
+      "image": "",
+      "alt": "",
+      "paragraphs": [
+        "Full-featured e-learning platform (onlineclass.live) with user registration, course management, live video streaming, and Razorpay & Stripe payment gateway integration for secure course enrollments."
+      ],
+      "points": [],
+      "tech": [
+        "PHP Laravel",
+        "MySQL",
+        "Razorpay",
+        "Stripe",
+        "Live Streaming"
+      ],
+      "links": [],
+      "name": "Online Education Platform",
+      "subtitle": ""
+    },
+    {
+      "status": "",
+      "categories": [
+        "devops",
+        "fullstack"
+      ],
+      "image": "",
+      "alt": "",
+      "paragraphs": [
+        "Architected and deployed a highly available, scalable 3-tier application on AWS. Utilizing VPCs, public/private subnets, application load balancers, and auto-scaling groups for a React.js frontend, Java backend, and PostgreSQL database."
+      ],
+      "points": [],
+      "tech": [
+        "AWS VPC/EC2",
+        "Java",
+        "React.js",
+        "PostgreSQL",
+        "ALB/ASG"
+      ],
+      "links": [],
+      "name": "3-Tier AWS Deployment",
+      "subtitle": ""
+    }
+  ],
+  "posts": [
+    {
+      "title": "Building India's PM Wani Public Wi-Fi Platform: A Developer's Inside Story",
+      "excerpt": "PM WANI (Wi-Fi Access Network Interface) is a landmark Government of India initiative launched by Prime Minister Narendra Modi to deliver affordable, high-speed public Wi-Fi across the entire country — from tier-3 cities to railway stations, rallies, and airports. I was directly involved in engineering the full-stack platform at Nevrio Technology Services — building the captive portal, admin panel, real-time node monitoring dashboard, and payment subscription system that powers this mission-critical infrastructure. This article walks through the technical architecture, challenges, and solutions we delivered.",
+      "date": "July 2023",
+      "tags": [
+        "PM Wani / Govt Tech"
+      ],
+      "href": "https://immunitynetworks.com/pmwani.html",
+      "label": "Explore PM Wani Platform"
+    },
+    {
+      "title": "Architecting Accutech ERP: Enterprise Modular Architecture & Database Scaling",
+      "excerpt": "Architectural deep-dive into engineering Accutech ERP — designing scalable multi-tenant schemas, modular service layers, role-based access control (RBAC), and high-throughput transaction processing for enterprise resource planning.",
+      "date": "August 2026",
+      "tags": [
+        "Architecture / Enterprise ERP",
+        "In Progress"
+      ],
+      "href": "https://accutecherp.com/",
+      "label": "Explore Platform"
+    },
+    {
+      "title": "Engineering TheHealerNet.in: Secure Healthcare Service Management Platform",
+      "excerpt": "How we designed and deployed TheHealerNet.in using React.js and Laravel on AWS EC2 — implementing secure patient onboarding, doctor appointment booking workflows, and responsive admin panels for healthcare operations.",
+      "date": "August 2026",
+      "tags": [
+        "Healthcare / Full Stack"
+      ],
+      "href": "https://thehealernet.in",
+      "label": "Explore Platform"
+    },
+    {
+      "title": "Scaling Colifyd.in & Engineering the Colifyd Team Android App Backend",
+      "excerpt": "Hands-on journey optimizing the Colifyd.in web platform and building backend services for the Colifyd Team Android app (Google Play) using Native PHP, featuring Aadhaar KYC verification, granular RBAC, and automated AWS cron pipelines.",
+      "date": "February 2026",
+      "tags": [
+        "Platform & Android App"
+      ],
+      "href": "https://colifyd.in",
+      "label": "Explore Platform"
+    },
+    {
+      "title": "Adventus.io: Multi-Tenant SaaS Architecture with Laravel & Vue.js",
+      "excerpt": "A practical case study on architecting the Adventus.io global student recruitment SaaS platform — multi-country tenant isolation, tenant-aware middleware, MySQL query optimization, and Bitbucket CI/CD pipelines.",
+      "date": "December 2025",
+      "tags": [
+        "Laravel SaaS / Adventus.io"
+      ],
+      "href": "https://adventus.io/",
+      "label": "Explore Adventus.io"
+    },
+    {
+      "title": "Building AiCerts Partner Portal: Scalable LMS & Partner Certification Workflows",
+      "excerpt": "Case study on developing the AiCerts LMS partner platform in partnership with Netcom Learning — architecting partner tier management, automated candidate certification pipelines, and RESTful APIs with high concurrent reliability.",
+      "date": "May 2025",
+      "tags": [
+        "LMS / Full Stack"
+      ],
+      "href": "https://partners.aicerts.ai/",
+      "label": "Explore Platform"
+    },
+    {
+      "title": "Integrating Razorpay & Stripe in Laravel: Webhook-Safe Architecture",
+      "excerpt": "How to implement Razorpay and Stripe payment gateways in Laravel with proper webhook signature verification, idempotent payment handling, and subscription lifecycle management for SaaS platforms.",
+      "date": "May 2024",
+      "tags": [
+        "Laravel / Payments"
+      ],
+      "href": "/#experience",
+      "label": "Read Case Study"
+    },
+    {
+      "title": "Containerizing PHP Laravel Apps: Docker to Kubernetes Deployment",
+      "excerpt": "Create minimal multi-stage Dockerfiles for Laravel PHP, deploy service replicas on Kubernetes, configure Nginx Ingress controllers, and set up horizontal pod autoscaling for production workloads.",
+      "date": "Apr 2024",
+      "tags": [
+        "Docker / K8s"
+      ],
+      "href": "/#projects",
+      "label": "View Projects"
+    },
+    {
+      "title": "Deploying Secure AWS VPCs with Terraform: A Complete Guide",
+      "excerpt": "Scripting modular, cloud-agnostic networking blueprints in AWS using Terraform — setting up public/private subnets, internet gateways, NAT gateways, ALBs, and locking down IAM security policies.",
+      "date": "Mar 2024",
+      "tags": [
+        "AWS & Terraform"
+      ],
+      "href": "/#projects",
+      "label": "View Architecture"
+    },
+    {
+      "title": "Laravel Passport OAuth2: Secure API Authentication for Mobile Apps",
+      "excerpt": "Step-by-step implementation of Laravel Passport OAuth2 for issuing and refreshing access tokens for mobile API clients — covering scopes, token revocation, and client credential grants.",
+      "date": "Feb 2024",
+      "tags": [
+        "API / Security"
+      ],
+      "href": "/#projects",
+      "label": "View API Work"
+    },
+    {
+      "title": "Mastering Eloquent ORM: N+1 Queries & Database Optimizations",
+      "excerpt": "Identify database bottlenecks in Laravel apps, resolve N+1 select issues with eager loading, apply compound indexing in MySQL, and use query caching strategies to handle high-concurrency loads.",
+      "date": "Jan 2024",
+      "tags": [
+        "Laravel"
+      ],
+      "href": "/#experience",
+      "label": "Read Case Study"
+    },
+    {
+      "title": "PM Wani Admin Panel: Real-Time Node Monitoring & Analytics",
+      "excerpt": "Inside the PM Wani admin control panel: how we built real-time Wi-Fi node health monitoring, network analytics dashboards, user account management, and data-usage reports using PHP Laravel with AJAX-driven live updates.",
+      "date": "Dec 2023",
+      "tags": [
+        "PM Wani"
+      ],
+      "href": "https://immunitynetworks.com/pmwani.html",
+      "label": "Explore PM Wani"
+    },
+    {
+      "title": "Building an Inventory Management Admin Panel with Filament PHP",
+      "excerpt": "A complete walkthrough of building a role-based inventory management system using Laravel Filament — Admin, Manager, and Staff roles, stock tracking, audit logs, Filament Shield permissions, and full Docker containerization for consistent deployment.",
+      "date": "Nov 2023",
+      "tags": [
+        "Filament / Laravel"
+      ],
+      "href": "/#projects",
+      "label": "View Project"
+    },
+    {
+      "title": "PM Wani at Scale: Wi-Fi for Rallies, Railways & Airports",
+      "excerpt": "Covering the deployment challenges of rolling out PM Wani hotspots at mass-scale public venues — PM Modi rallies, Indian railway stations, and airports. Discusses how the platform handles thousands of concurrent sessions, network node monitoring, and failover strategies.",
+      "date": "Oct 2023",
+      "tags": [
+        "PM Wani"
+      ],
+      "href": "https://immunitynetworks.com/pmwani.html",
+      "label": "Explore PM Wani"
+    },
+    {
+      "title": "Designing REST APIs for the PM Wani Mobile App",
+      "excerpt": "How I architected the RESTful API layer consumed by the PM Wani mobile application — covering Laravel Passport OAuth2 token flow, endpoint versioning, rate limiting, captive portal handshake APIs, and session renewal for hotspot users.",
+      "date": "Sep 2023",
+      "tags": [
+        "API Development"
+      ],
+      "href": "https://immunitynetworks.com/pmwani.html",
+      "label": "Explore PM Wani"
+    },
+    {
+      "title": "PM Wani Wi-Fi Subscription: Buy, Track & Manage Data Packs",
+      "excerpt": "Deep dive into designing the Wi-Fi subscription module — how users buy data packs, how usage is tracked in real-time via MySQL, and how Razorpay payment gateway was integrated for seamless billing. Also covers MD5 auth tokens and session management for hotspot access control.",
+      "date": "Aug 2023",
+      "tags": [
+        "PM Wani"
+      ],
+      "href": "https://immunitynetworks.com/pmwani.html",
+      "label": "Explore PM Wani"
+    }
+  ],
+  "services": [
+    {
+      "title": "PHP & Laravel Development",
+      "text": "Expert creation of modular MVC applications using PHP and Laravel framework. Implementing clean migrations, seeders, middleware mechanisms, and secure authentication flows."
+    },
+    {
+      "title": "REST API Development",
+      "text": "Designing scalable and secure RESTful endpoints. Experienced with OAuth, API security, token verification, rates limiting, JSON specifications, and documentation using Swagger/Postman."
+    },
+    {
+      "title": "Full Stack Web Development",
+      "text": "Creating responsive client-side interfaces integrated with functional server engines. Proficient in HTML5, CSS3, JavaScript, jQuery, React.js, and Node.js."
+    },
+    {
+      "title": "AWS Cloud Infrastructure",
+      "text": "Setting up secure configurations inside AWS. Deep knowledge of EC2 compute, S3 storage buckets, RDS databases, IAM security roles, VPC subnet routings, and CloudWatch alarms."
+    },
+    {
+      "title": "Docker Containerization",
+      "text": "Isolating configurations using Docker containers. Creating optimized multi-stage Dockerfiles and managing multi-container local clusters via Docker Compose."
+    },
+    {
+      "title": "Kubernetes Deployment",
+      "text": "Orchestrating microservice architectures. Deploying nodes, managing services, ingress controller configurations, secret maps, volumes, and auto-scaling pods."
+    },
+    {
+      "title": "Terraform (IaC)",
+      "text": "Writing reusable Infrastructure as Code configurations to automate cloud resource provisioning. Creating modular plans that minimize human deployment errors."
+    },
+    {
+      "title": "Jenkins CI/CD Automation",
+      "text": "Creating fully automated continuous integration and delivery pipelines. Triggering unit tests on push events, building images, and deploying to AWS servers."
+    },
+    {
+      "title": "Deployment & Monitoring",
+      "text": "Ensuring application uptime through continuous metrics reporting. Configuring web server logs (Nginx/Apache), log rotate setups, and service alerts."
+    },
+    {
+      "title": "Database Design",
+      "text": "Designing optimized schemas for transactional integrity. Index configurations, sub-query optimizations, stored procedures, and handling migrations under heavy traffic loads."
+    },
+    {
+      "title": "Mobile App Development",
+      "text": "Building native and cross-platform mobile applications using NativePHP, Flutter, and React Native. Experienced in REST API integration, authentication flows, payment gateways, and app-side wallet/balance systems for production Android apps."
+    },
+    {
+      "title": "WordPress & Shopify Development",
+      "text": "Custom WordPress theme and plugin development, and Shopify store setup, customization, and app integrations. Building content-managed and e-commerce sites for clients who need a CMS-driven or storefront solution rather than a custom-built platform."
+    },
+    {
+      "title": "Legacy System Migration & Technology Upgrades",
+      "text": "Migrating existing applications to modern tech stacks — including full architecture redesigns from legacy frameworks to React.js and Laravel with modular, module-based structures. Experienced in planning zero-downtime migrations, re-architecting monoliths into maintainable modules, and modernizing deployment pipelines (Docker, AWS) alongside the code migration."
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Full-Stack Developer (Part-time)",
+      "company": "Allifyd Technology LLP",
+      "dates": "Aug 2026 – Present",
+      "place": "Remote",
+      "brief": "Sole technical owner, building two Colifyd mobile apps with NativePHP and Laravel.",
+      "points": [
+        "Acting as sole technical owner in a forward-deployed role, leading client discussions, new architecture, and maintenance.",
+        "Developing <strong>2 Colifyd apps</strong> (user app and Colifyd Team) with <strong>NativePHP and Laravel</strong>, publishing on Google Play and the App Store.",
+        "Managing multiple AWS services, GitHub repositories, and server hosting."
+      ]
+    },
+    {
+      "title": "Full-Stack Developer",
+      "company": "ToXSL Technologies Pvt. Ltd.",
+      "dates": "Dec 2025 – May 2026",
+      "place": "Mohali, Punjab",
+      "brief": "Built 8+ client applications, shipped 6 mobile apps, and ran 15+ production servers on AWS.",
+      "points": [
+        "Built <strong>8+ client applications</strong> in healthcare, business management, and hospitality with PHP (Yii2, Laravel) and React.js, owning backend architecture.",
+        "Delivered <strong>6 Android and iOS apps</strong> end to end, from UI flows and builds to approval on App Store Connect and Google Play Console.",
+        "Automated deployments with GitHub Actions and Docker-based CI/CD pipelines, cutting release time from <strong>~45 to under 10 minutes</strong>.",
+        "Maintained <strong>15+ production servers</strong> on AWS (EC2, S3, RDS, CloudWatch) at <strong>99.9% uptime</strong> through Nginx tuning, automated backups, and monitoring alerts.",
+        "Spearheaded modular ERP and inventory management systems from scratch, with 4 core modules: stock, purchase, sales, and reporting.",
+        "Mentored <strong>10 developers</strong> through code reviews and architecture guidance.",
+        "Tuned MySQL queries with indexing and caching (<strong>~40% faster APIs</strong>) and integrated Razorpay and Stripe webhooks across 5+ platforms."
+      ]
+    },
+    {
+      "title": "Software Developer – SaaS Platform",
+      "company": "Adventus.io",
+      "dates": "Apr 2025 – Dec 2025",
+      "place": "Chandigarh",
+      "brief": "Engineered the Student Portal used by 10,000+ students on a multi-tenant SaaS platform.",
+      "points": [
+        "Engineered the <strong>Student Portal</strong> (admissions, course search, document uploads, tracking) with Laravel, Vue.js, and MySQL for <strong>10,000+ students</strong>.",
+        "Designed <strong>20+ RESTful API endpoints</strong> for student, recruiter, and institution modules within a multi-tenant SaaS architecture.",
+        "Moved document storage to AWS S3 and shifted heavy processing to Laravel Queues, reducing upload failures by <strong>~35%</strong>."
+      ]
+    },
+    {
+      "title": "Software Developer – PM-WANI Wi-Fi Project",
+      "company": "Nevrio Technology Services Pvt. Ltd.",
+      "dates": "Jul 2023 – Apr 2025",
+      "place": "Chandigarh",
+      "brief": "Architected the backend of a government-backed public Wi-Fi platform with 5,000+ users.",
+      "points": [
+        "Architected backend services for the government-backed <strong>PM-WANI public Wi-Fi platform</strong> on Laravel and MySQL, supporting <strong>5,000+ users</strong>.",
+        "Created an admin panel for network settings, user accounts, and usage analytics, cutting operators' manual reporting effort by <strong>~50%</strong>.",
+        "Implemented authentication, authorization, and role-based access control (RBAC) across 3 user roles: admins, operators, and end users.",
+        "Shipped ERP and inventory modules for other clients with Laravel and Filament.",
+        "Launched a secure payment gateway and responsive portal (HTML, CSS, JavaScript, AJAX), processing <strong>1,000+ prepaid plan purchases</strong> per month."
+      ]
+    },
+    {
+      "title": "Junior Software Developer – onlineclass.live",
+      "company": "Baseline IT Development Pvt. Ltd.",
+      "dates": "Jun 2022 – Jun 2023",
+      "place": "Mohali, Punjab",
+      "brief": "Developed an e-learning platform with live video classes for 1,000+ learners.",
+      "points": [
+        "Developed an e-learning platform with Laravel, JavaScript, and MySQL, offering registration, course management, and live video classes for <strong>1,000+ learners</strong>.",
+        "Linked payments to enrollment (<strong>~60% less paperwork</strong>) and sped up pages by <strong>~30%</strong> via query optimization."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "Backend",
+      "items": "PHP 8, Laravel, Yii2, CodeIgniter, RESTful APIs, Eloquent ORM, Laravel Queues, Authentication & RBAC, Node.js"
+    },
+    {
+      "name": "Frontend",
+      "items": "React.js, Vue.js, JavaScript (ES6+), TypeScript, HTML5, CSS3, AJAX, Filament"
+    },
+    {
+      "name": "Databases",
+      "items": "MySQL, PostgreSQL, Database Design, Query Optimization, Indexing, Data Migration"
+    },
+    {
+      "name": "Cloud & deployment",
+      "items": "AWS (EC2, S3, RDS, CloudWatch, IAM, Route 53, CloudFormation), Docker, CI/CD, GitHub Actions, GitLab CI, Jenkins, Linux, Nginx"
+    },
+    {
+      "name": "Mobile apps",
+      "items": "NativePHP, Android & iOS Builds, App Store Connect, Google Play Console, TestFlight"
+    },
+    {
+      "name": "Architecture",
+      "items": "Modular Design, ERP Systems, Multi-tenant SaaS, Microservices, MVC, OOP, SOLID"
+    },
+    {
+      "name": "AI-assisted development",
+      "items": "Claude, Cursor, ChatGPT, GitHub Copilot, Prompt Engineering"
+    },
+    {
+      "name": "Solution delivery",
+      "items": "Requirement Scoping, End-to-End Ownership, Enterprise Integration, Legacy Migration, Rapid Prototyping, Production Deployment"
+    },
+    {
+      "name": "Integrations & tools",
+      "items": "Razorpay, Stripe, Webhooks, Third-party APIs, Git, PHPUnit, Agile/Scrum"
+    }
+  ],
+  "summary": "Full-Stack Developer with <strong>4+ years</strong> of experience building and shipping web and mobile applications with PHP, Laravel, Yii2, React.js, Vue.js, and MySQL. Delivered <strong>20+ live production projects</strong>, including 10–12 built from scratch and owned end to end, from scoping client requirements and architecture to code, cloud servers, and app stores. Specialized in modular ERP and inventory management systems, multi-tenant SaaS, RESTful APIs, and legacy modernization. Experienced in Android and iOS apps, AWS, Docker, CI/CD, and AI-assisted development."
+}

@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Shriram Kumar — Tech Insights & PM Wani</title>
+    <meta name="description"
+        content="Technical blog by Shriram Kumar. Read about PM Wani government Wi-Fi project, Laravel, AWS, Docker, API Development, and DevOps automation.">
+    <meta name="keywords"
+        content="PM Wani Wi-Fi blog, Laravel tips, DevOps tutorials, AWS cloud, Shriram Kumar blog, government Wi-Fi India, inventory management API">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Blog | Shriram Kumar">
+    <meta property="og:description"
+        content="Technical articles on PM Wani government Wi-Fi, Laravel, AWS, Docker, Kubernetes, and CI/CD automation by Shriram Kumar.">
+    <meta property="og:image" content="https://shriramkumar010-byte.github.io/assets/images/profile.jpg">
+
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+    <!-- Inline Script to ensure light theme -->
+    <script>
+        (function () {
+            document.documentElement.setAttribute('data-bs-theme', 'light');
+        })();
+    </script>
+
+    <style>
+        /* ──────────────── Blog Page Styles ──────────────── */
+        /* ── Sidebar ── */
+
+        .blog-sidebar-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius-md);
+            padding: 1.4rem;
+            backdrop-filter: blur(10px);
+        }
+
+        .blog-sidebar-title {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            color: var(--text-muted);
+            margin-bottom: 1rem;
+        }
+
+        /* Search input fix */
+
+        .blog-search-wrap {
+            display: flex;
+            gap: 0;
+            border: 1px solid var(--border-color-hover);
+            border-radius: var(--border-radius-sm);
+            overflow: hidden;
+        }
+
+        .blog-search-wrap input {
+            flex: 1;
+            background: var(--bg-body);
+            border: none;
+            outline: none;
+            color: var(--text-primary);
+            padding: 0.55rem 0.9rem;
+            font-size: 0.85rem;
+        }
+
+        .blog-search-wrap input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .blog-search-wrap button {
+            background: var(--accent-gradient);
+            border: none;
+            color: #fff;
+            padding: 0 0.9rem;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: opacity 0.2s;
+        }
+
+        .blog-search-wrap button:hover {
+            opacity: 0.85;
+        }
+
+        /* Category links */
+
+        .blog-cat-link {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.45rem 0.5rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: background 0.2s, color 0.2s, padding-left 0.2s;
+        }
+
+        .blog-cat-link:hover {
+            background: rgba(143, 42, 92, 0.08);
+            color: var(--accent-primary);
+            padding-left: 0.9rem;
+        }
+
+        .blog-cat-link .cat-count {
+            font-size: 0.72rem;
+            font-weight: 700;
+            background: rgba(143, 42, 92, 0.12);
+            color: var(--accent-primary);
+            border-radius: 20px;
+            padding: 1px 8px;
+        }
+
+        /* ── Blog Card ── */
+
+        .blog-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--border-color-hover);
+            box-shadow: var(--card-shadow-hover);
+        }
+
+        /* Coloured top accent bar */
+
+        .blog-card-accent {
+            height: 4px;
+            width: 100%;
+        }
+
+        .blog-card-accent.accent-blue {
+            background: linear-gradient(90deg, #0ea5e9, #38bdf8);
+        }
+
+        .blog-card-accent.accent-purple {
+            background: linear-gradient(90deg, #8b5cf6, #c084fc);
+        }
+
+        .blog-card-accent.accent-green {
+            background: linear-gradient(90deg, #10b981, #34d399);
+        }
+
+        .blog-card-accent.accent-orange {
+            background: linear-gradient(90deg, #f59e0b, #fbbf24);
+        }
+
+        .blog-card-accent.accent-gold {
+            background: linear-gradient(90deg, #b45309, #f59e0b, #fbbf24);
+        }
+
+        .blog-card-accent.accent-red {
+            background: linear-gradient(90deg, #ef4444, #f87171);
+        }
+
+        .blog-card-accent.accent-teal {
+            background: linear-gradient(90deg, #06b6d4, #22d3ee);
+        }
+
+        /* Card body */
+
+        .blog-card-body {
+            padding: 1.3rem 1.4rem;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Tag + date row */
+
+        .blog-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.5rem;
+            margin-bottom: 0.9rem;
+            flex-wrap: wrap;
+        }
+
+        .blog-tag {
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.07em;
+            color: var(--accent-primary);
+            background: rgba(143, 42, 92, 0.08);
+            border: 1px solid rgba(143, 42, 92, 0.18);
+            border-radius: 4px;
+            padding: 2px 8px;
+            white-space: nowrap;
+        }
+
+        .blog-tag.tag-govt {
+            color: #b45309;
+            background: rgba(245, 158, 11, 0.1);
+            border-color: rgba(245, 158, 11, 0.3);
+        }
+
+        .blog-tag.tag-api {
+            color: #10b981;
+            background: rgba(16, 185, 129, 0.08);
+            border-color: rgba(16, 185, 129, 0.2);
+        }
+
+        .blog-tag.tag-devops {
+            color: #8b5cf6;
+            background: rgba(139, 92, 246, 0.08);
+            border-color: rgba(139, 92, 246, 0.2);
+        }
+
+        .blog-date {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+            white-space: nowrap;
+        }
+
+        .blog-card-title {
+            font-size: 0.97rem;
+            font-weight: 700;
+            line-height: 1.4;
+            color: var(--text-primary);
+            margin-bottom: 0.7rem;
+        }
+
+        .blog-card-excerpt {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.65;
+            flex: 1;
+            margin-bottom: 0;
+        }
+
+        /* Read more footer */
+
+        .blog-card-footer {
+            padding: 0.75rem 1.4rem 1.1rem;
+            border-top: 1px solid var(--border-color);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .blog-read-link {
+            font-size: 0.82rem;
+            font-weight: 700;
+            background: var(--accent-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            transition: gap 0.2s;
+        }
+
+        .blog-read-link:hover {
+            gap: 7px;
+        }
+
+        .blog-read-time {
+            font-size: 0.75rem;
+            color: var(--text-muted);
+        }
+
+        /* ── Featured (full-width) article ── */
+
+        .blog-card-featured {
+            border-color: rgba(245, 158, 11, 0.35) !important;
+            box-shadow: 0 0 24px rgba(245, 158, 11, 0.08) !important;
+        }
+
+        .featured-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: linear-gradient(135deg, #b45309, #f59e0b, #fbbf24);
+            color: #0f172a;
+            font-size: 0.66rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 2px 10px;
+            border-radius: 20px;
+            margin-bottom: 0.6rem;
+            box-shadow: 0 2px 8px rgba(245, 158, 11, 0.4);
+        }
+
+        /* ── Tags row in sidebar ── */
+
+        .tag-cloud {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .tag-cloud-item {
+            font-size: 0.73rem;
+            font-weight: 600;
+            padding: 3px 10px;
+            background: rgba(143, 42, 92, 0.06);
+            border: 1px solid var(--border-color-hover);
+            color: var(--text-secondary);
+            border-radius: 4px;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .tag-cloud-item:hover {
+            background: rgba(143, 42, 92, 0.12);
+            color: var(--accent-primary);
+            border-color: rgba(143, 42, 92, 0.3);
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Shriram Kumar</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="section-title-wrapper animate-on-scroll">
+                <h1 class="section-title">Technical Blog</h1>
+                <p class="section-desc">Developer insights on enterprise SaaS and ERP architecture, government-backed
+                    platforms, cloud infrastructure, and real-world DevOps automation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-4">
+        <div class="container">
+            <div class="row g-4 align-items-start">
+
+                <!-- ════════════════ SIDEBAR ════════════════ -->
+                <div class="col-lg-3 animate-on-scroll">
+
+                    <!-- Search -->
+                    <div class="blog-sidebar-card mb-3">
+                        <div class="blog-sidebar-title">Search Articles</div>
+                        <div class="blog-search-wrap">
+                            <input type="text" id="blogSearch" placeholder="Search topics..."
+                                aria-label="Search blog articles">
+                            <button type="button" aria-label="Search"><i class="bi bi-search"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- Categories -->
+                    <div class="blog-sidebar-card mb-3">
+                        <div class="blog-sidebar-title">Categories</div>
+                        <div class="d-flex flex-column gap-1">
+                            <a href="#" class="blog-cat-link"><span>PM Wani / Govt Tech</span><span
+                                    class="cat-count">5</span></a>
+                            <a href="#" class="blog-cat-link"><span>Laravel / PHP</span><span
+                                    class="cat-count">12</span></a>
+                            <a href="#" class="blog-cat-link"><span>API Development</span><span
+                                    class="cat-count">11</span></a>
+                            <a href="#" class="blog-cat-link"><span>AWS Cloud</span><span class="cat-count">8</span></a>
+                            <a href="#" class="blog-cat-link"><span>DevOps / CI/CD</span><span
+                                    class="cat-count">9</span></a>
+                            <a href="#" class="blog-cat-link"><span>Docker</span><span class="cat-count">6</span></a>
+                            <a href="#" class="blog-cat-link"><span>Kubernetes</span><span
+                                    class="cat-count">5</span></a>
+                            <a href="#" class="blog-cat-link"><span>Terraform</span><span class="cat-count">7</span></a>
+                            <a href="#" class="blog-cat-link"><span>Inventory Systems</span><span
+                                    class="cat-count">3</span></a>
+                        </div>
+                    </div>
+
+                    <!-- Tag Cloud -->
+                    <div class="blog-sidebar-card mb-3">
+                        <div class="blog-sidebar-title">Popular Tags</div>
+                        <div class="tag-cloud">
+                            <a href="#" class="tag-cloud-item">PM Wani</a>
+                            <a href="#" class="tag-cloud-item">Accutech ERP</a>
+                            <a href="#" class="tag-cloud-item">AiCerts</a>
+                            <a href="#" class="tag-cloud-item">Adventus.io</a>
+                            <a href="#" class="tag-cloud-item">TheHealerNet</a>
+                            <a href="#" class="tag-cloud-item">Colifyd</a>
+                            <a href="#" class="tag-cloud-item">Laravel</a>
+                            <a href="#" class="tag-cloud-item">Govt Wi-Fi</a>
+                            <a href="#" class="tag-cloud-item">REST API</a>
+                            <a href="#" class="tag-cloud-item">AWS</a>
+                            <a href="#" class="tag-cloud-item">Docker</a>
+                            <a href="#" class="tag-cloud-item">Razorpay</a>
+                            <a href="#" class="tag-cloud-item">OAuth</a>
+                            <a href="#" class="tag-cloud-item">Filament</a>
+                            <a href="#" class="tag-cloud-item">Yii2</a>
+                            <a href="#" class="tag-cloud-item">CI/CD</a>
+                            <a href="#" class="tag-cloud-item">Terraform</a>
+                            <a href="#" class="tag-cloud-item">Vue.js</a>
+                        </div>
+                    </div>
+
+                    <!-- About the Author -->
+                    <div class="blog-sidebar-card">
+                        <div class="blog-sidebar-title">About the Author</div>
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <img src="assets/images/profile.jpg" alt="Shriram Kumar"
+                                style="width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--accent-primary);">
+                            <div>
+                                <div style="font-size:0.88rem;font-weight:700;color:var(--text-primary);">Shriram Kumar
+                                </div>
+                                <div style="font-size:0.75rem;color:var(--text-muted);">Full-Stack Developer</div>
+                            </div>
+                        </div>
+                        <p style="font-size:0.8rem;color:var(--text-secondary);line-height:1.6;margin-bottom:0;">
+                            4+ years building government platforms, SaaS products, and cloud infrastructure. Writing
+                            about real-world software challenges and solutions.
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- ════════════════ ARTICLES GRID ════════════════ -->
+                <div class="col-lg-9">
+
+                    <!-- ── FEATURED FULL-WIDTH — PM WANI LAUNCH ── -->
+                    <div class="blog-card blog-card-featured mb-4 animate-on-scroll">
+                        <div class="blog-card-accent accent-gold"></div>
+                        <div class="blog-card-body">
+                            <div class="mb-1">
+                                <span class="featured-badge"><i class="bi bi-shield-fill-check"></i> Featured —
+                                    Government Project</span>
+                            </div>
+                            <div class="blog-meta">
+                                <span class="blog-tag tag-govt">PM Wani / Govt Tech</span>
+                                <span class="blog-date"><i class="bi bi-calendar3 me-1"></i>July 2023</span>
+                            </div>
+                            <h2 class="blog-card-title" style="font-size:1.2rem;">
+                                Building India's PM Wani Public Wi-Fi Platform — A Developer's Inside Story
+                            </h2>
+                            <p class="blog-card-excerpt">
+                                PM WANI (Wi-Fi Access Network Interface) is a <strong>landmark Government of India
+                                    initiative</strong> launched by Prime Minister Narendra Modi to deliver affordable,
+                                high-speed public Wi-Fi across the entire country —
+                                from tier-3 cities to railway stations, rallies, and airports. I was directly involved
+                                in <strong>engineering the full-stack platform</strong> at Nevrio Technology Services —
+                                building the captive portal, admin panel, real-time
+                                node monitoring dashboard, and payment subscription system that powers this
+                                mission-critical infrastructure. This article walks through the technical architecture,
+                                challenges, and solutions we delivered.
+                            </p>
+                        </div>
+                        <div class="blog-card-footer">
+                            <a href="https://immunitynetworks.com/pmwani.html" target="_blank" rel="noopener noreferrer"
+                                class="blog-read-link">Explore PM Wani Platform <i
+                                    class="bi bi-box-arrow-up-right ms-1"></i></a>
+                            <span class="blog-read-time"><i class="bi bi-clock me-1"></i>12 min read</span>
+                        </div>
+                    </div>
+
+                    <!-- ── 3-COLUMN GRID ── -->
+                    <div class="row g-4">
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-purple"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <div class="d-flex align-items-center gap-2 flex-wrap">
+                                            <span class="blog-tag">Architecture / Enterprise ERP</span>
+                                            <span class="blog-tag"
+                                                style="color:#d97706; background:rgba(245,158,11,0.12); border-color:rgba(245,158,11,0.35); font-size:0.68rem; font-weight:700;"><i
+                                                    class="bi bi-arrow-repeat me-1"></i>In Progress</span>
+                                        </div>
+                                        <span class="blog-date">August 2026</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Architecting Accutech ERP — Enterprise Modular
+                                        Architecture &amp; Database Scaling</h3>
+                                    <p class="blog-card-excerpt">
+                                        Architectural deep-dive into engineering Accutech ERP — designing scalable
+                                        multi-tenant schemas, modular service layers, role-based access control (RBAC),
+                                        and high-throughput transaction processing for enterprise resource planning.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://accutecherp.com/" target="_blank" rel="noopener noreferrer"
+                                        class="blog-read-link">Explore Platform <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">10 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-green"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag">Healthcare / Full Stack</span>
+                                        <span class="blog-date">August 2026</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Engineering TheHealerNet.in — Secure Healthcare Service
+                                        Management Platform</h3>
+                                    <p class="blog-card-excerpt">
+                                        How we designed and deployed TheHealerNet.in using React.js and Laravel on AWS
+                                        EC2 — implementing secure patient onboarding, doctor appointment booking
+                                        workflows, and responsive admin panels for healthcare operations.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://thehealernet.in" target="_blank" rel="noopener noreferrer"
+                                        class="blog-read-link">Explore Platform <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">7 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-orange"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag">Platform &amp; Android App</span>
+                                        <span class="blog-date">February 2026</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Scaling Colifyd.in &amp; Engineering the Colifyd Team
+                                        Android App Backend</h3>
+                                    <p class="blog-card-excerpt">
+                                        Hands-on journey optimizing the Colifyd.in web platform and building backend
+                                        services for the Colifyd Team Android app (Google Play) using Native PHP,
+                                        featuring Aadhaar KYC verification, granular RBAC, and automated AWS cron
+                                        pipelines.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://colifyd.in" target="_blank" rel="noopener noreferrer"
+                                        class="blog-read-link">Explore Platform <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">9 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-purple"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag">Laravel SaaS / Adventus.io</span>
+                                        <span class="blog-date">December 2025</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Adventus.io — Multi-Tenant SaaS Architecture with
+                                        Laravel &amp; Vue.js</h3>
+                                    <p class="blog-card-excerpt">
+                                        A practical case study on architecting the Adventus.io global student
+                                        recruitment SaaS platform — multi-country tenant isolation, tenant-aware
+                                        middleware, MySQL query optimization, and Bitbucket CI/CD pipelines.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://adventus.io/" target="_blank" rel="noopener noreferrer"
+                                        class="blog-read-link">Explore Adventus.io <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">11 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-teal"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag">LMS / Full Stack</span>
+                                        <span class="blog-date">May 2025</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Building AiCerts Partner Portal — Scalable LMS &amp;
+                                        Partner Certification Workflows</h3>
+                                    <p class="blog-card-excerpt">
+                                        Case study on developing the AiCerts LMS partner platform in partnership with
+                                        Netcom Learning — architecting partner tier management, automated candidate
+                                        certification pipelines, and RESTful APIs with high concurrent reliability.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://partners.aicerts.ai/" target="_blank" rel="noopener noreferrer"
+                                        class="blog-read-link">Explore Platform <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">8 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-green"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag">Laravel / Payments</span>
+                                        <span class="blog-date">May 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Integrating Razorpay &amp; Stripe in Laravel —
+                                        Webhook-Safe Architecture</h3>
+                                    <p class="blog-card-excerpt">
+                                        How to implement Razorpay and Stripe payment gateways in Laravel with proper
+                                        webhook signature verification, idempotent payment handling, and subscription
+                                        lifecycle management for SaaS platforms.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="experience.html" class="blog-read-link">Read Case Study <i
+                                            class="bi bi-arrow-right-short"></i></a>
+                                    <span class="blog-read-time">8 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-blue"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-devops">Docker / K8s</span>
+                                        <span class="blog-date">Apr 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Containerizing PHP Laravel Apps — Docker to Kubernetes
+                                        Deployment</h3>
+                                    <p class="blog-card-excerpt">
+                                        Create minimal multi-stage Dockerfiles for Laravel PHP, deploy service replicas
+                                        on Kubernetes, configure Nginx Ingress controllers, and set up horizontal pod
+                                        autoscaling for production workloads.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="projects.html" class="blog-read-link">View Projects <i
+                                            class="bi bi-arrow-right-short"></i></a>
+                                    <span class="blog-read-time">9 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-teal"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-devops">AWS &amp; Terraform</span>
+                                        <span class="blog-date">Mar 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Deploying Secure AWS VPCs with Terraform — A Complete
+                                        Guide</h3>
+                                    <p class="blog-card-excerpt">
+                                        Scripting modular, cloud-agnostic networking blueprints in AWS using Terraform —
+                                        setting up public/private subnets, internet gateways, NAT gateways, ALBs, and
+                                        locking down IAM security policies.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="projects.html" class="blog-read-link">View Architecture <i
+                                            class="bi bi-arrow-right-short"></i></a>
+                                    <span class="blog-read-time">10 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-purple"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-api">API / Security</span>
+                                        <span class="blog-date">Feb 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Laravel Passport OAuth2 — Secure API Authentication for
+                                        Mobile Apps</h3>
+                                    <p class="blog-card-excerpt">
+                                        Step-by-step implementation of Laravel Passport OAuth2 for issuing and
+                                        refreshing access tokens for mobile API clients — covering scopes, token
+                                        revocation, and client credential grants.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="projects.html" class="blog-read-link">View API Work <i
+                                            class="bi bi-arrow-right-short"></i></a>
+                                    <span class="blog-read-time">7 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-blue"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag">Laravel</span>
+                                        <span class="blog-date">Jan 2024</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Mastering Eloquent ORM — N+1 Queries &amp; Database
+                                        Optimizations</h3>
+                                    <p class="blog-card-excerpt">
+                                        Identify database bottlenecks in Laravel apps, resolve N+1 select issues with
+                                        eager loading, apply compound indexing in MySQL, and use query caching
+                                        strategies to handle high-concurrency loads.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="experience.html" class="blog-read-link">Read Case Study <i
+                                            class="bi bi-arrow-right-short"></i></a>
+                                    <span class="blog-read-time">8 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-gold"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-govt">PM Wani</span>
+                                        <span class="blog-date">Dec 2023</span>
+                                    </div>
+                                    <h3 class="blog-card-title">PM Wani Admin Panel — Real-Time Node Monitoring &amp;
+                                        Analytics</h3>
+                                    <p class="blog-card-excerpt">
+                                        Inside the PM Wani admin control panel: how we built real-time Wi-Fi node health
+                                        monitoring, network analytics dashboards, user account management, and
+                                        data-usage reports using PHP Laravel with AJAX-driven live updates.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://immunitynetworks.com/pmwani.html" target="_blank"
+                                        rel="noopener noreferrer" class="blog-read-link">Explore PM Wani <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">8 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-green"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-api">Filament / Laravel</span>
+                                        <span class="blog-date">Nov 2023</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Building an Inventory Management Admin Panel with
+                                        Filament PHP</h3>
+                                    <p class="blog-card-excerpt">
+                                        A complete walkthrough of building a role-based inventory management system
+                                        using Laravel Filament — Admin, Manager, and Staff roles, stock tracking, audit
+                                        logs, Filament Shield permissions, and full Docker containerization for
+                                        consistent deployment.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="projects.html" class="blog-read-link">View Project <i
+                                            class="bi bi-arrow-right-short"></i></a>
+                                    <span class="blog-read-time">10 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-gold"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-govt">PM Wani</span>
+                                        <span class="blog-date">Oct 2023</span>
+                                    </div>
+                                    <h3 class="blog-card-title">PM Wani at Scale — Wi-Fi for Rallies, Railways &amp;
+                                        Airports</h3>
+                                    <p class="blog-card-excerpt">
+                                        Covering the deployment challenges of rolling out PM Wani hotspots at mass-scale
+                                        public venues — PM Modi rallies, Indian railway stations, and airports.
+                                        Discusses how the platform handles thousands of concurrent sessions, network
+                                        node monitoring, and failover strategies.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://immunitynetworks.com/pmwani.html" target="_blank"
+                                        rel="noopener noreferrer" class="blog-read-link">Explore PM Wani <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">7 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-orange"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-api">API Development</span>
+                                        <span class="blog-date">Sep 2023</span>
+                                    </div>
+                                    <h3 class="blog-card-title">Designing REST APIs for the PM Wani Mobile App</h3>
+                                    <p class="blog-card-excerpt">
+                                        How I architected the RESTful API layer consumed by the PM Wani mobile
+                                        application — covering Laravel Passport OAuth2 token flow, endpoint versioning,
+                                        rate limiting, captive portal handshake APIs, and session renewal for hotspot
+                                        users.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://immunitynetworks.com/pmwani.html" target="_blank"
+                                        rel="noopener noreferrer" class="blog-read-link">Explore PM Wani <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">8 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 col-xl-4 animate-on-scroll">
+                            <div class="blog-card">
+                                <div class="blog-card-accent accent-gold"></div>
+                                <div class="blog-card-body">
+                                    <div class="blog-meta">
+                                        <span class="blog-tag tag-govt">PM Wani</span>
+                                        <span class="blog-date">Aug 2023</span>
+                                    </div>
+                                    <h3 class="blog-card-title">PM Wani Wi-Fi Subscription — Buy, Track &amp; Manage
+                                        Data Packs</h3>
+                                    <p class="blog-card-excerpt">
+                                        Deep dive into designing the Wi-Fi subscription module — how users buy data
+                                        packs, how usage is tracked in real-time via MySQL, and how Razorpay payment
+                                        gateway was integrated for seamless billing. Also covers MD5 auth tokens and
+                                        session management for hotspot access control.
+                                    </p>
+                                </div>
+                                <div class="blog-card-footer">
+                                    <a href="https://immunitynetworks.com/pmwani.html" target="_blank"
+                                        rel="noopener noreferrer" class="blog-read-link">Explore PM Wani <i
+                                            class="bi bi-box-arrow-up-right ms-1"></i></a>
+                                    <span class="blog-read-time">9 min</span>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <!-- /.row articles -->
+                </div>
+                <!-- /.col-lg-9 -->
+
+            </div>
+            <!-- /.row main -->
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row g-4 mb-4">
+                <div class="col-lg-5">
+                    <a class="footer-logo" href="index.html">Shriram Kumar</a>
+                    <p class="text-secondary max-width-sm mb-4">Full-stack software developer in Chandigarh, India. Open to relocation and remote work.</p>
+                    <div class="footer-social-links">
+                        <a href="https://github.com/shriramkumar010-byte" target="_blank" rel="noopener noreferrer" class="social-btn"
+                            aria-label="GitHub"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/in/shriram-kumar010/" target="_blank" rel="noopener noreferrer" class="social-btn"
+                            aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                        <a href="mailto:shriramkumar010@gmail.com" class="social-btn" aria-label="Email"><i
+                                class="bi bi-envelope-fill"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3 ms-auto">
+                    <h3 class="footer-title">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Me</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="experience.html">Experience</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <h3 class="footer-title">Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="resume.html">Resume</a></li>
+                        <li><a href="blog.html">Blog Articles</a></li>
+                        <li><a href="contact.html">Contact Me</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-color pt-4 text-center">
+                <p class="mb-0 text-muted" style="font-size: 0.9rem;">
+                    &copy; <span id="currentYear"></span> Shriram Kumar. All Rights Reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="bi bi-arrow-up-short"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

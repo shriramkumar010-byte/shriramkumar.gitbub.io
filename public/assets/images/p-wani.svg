@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="rectGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="wifiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background Card -->
+  <rect width="400" height="250" rx="16" fill="url(#rectGrad)" stroke="rgba(255, 255, 255, 0.05)" stroke-width="2" />
+  
+  <!-- Wifi Signal Rings -->
+  <g transform="translate(200, 100)" stroke="url(#wifiGrad)" stroke-width="6" fill="none" opacity="0.85">
+    <circle cx="0" cy="30" r="10" fill="url(#wifiGrad)" stroke="none" />
+    <path d="M -25,10 A 30,30 0 0,1 25,10" />
+    <path d="M -50,-10 A 60,60 0 0,1 50,-10" />
+    <path d="M -75,-30 A 90,90 0 0,1 75,-30" />
+  </g>
+
+  <!-- Mobile phone / User Portal Wireframe -->
+  <g transform="translate(50, 60)">
+    <rect width="70" height="130" rx="10" fill="#0f172a" stroke="rgba(255,255,255,0.15)" stroke-width="2" />
+    <!-- Screen elements -->
+    <rect x="5" y="15" width="60" height="100" rx="4" fill="#1e293b" />
+    <circle cx="35" cy="8" r="2" fill="rgba(255,255,255,0.3)" />
+    <!-- Wi-Fi login button -->
+    <rect x="15" y="75" width="40" height="15" rx="3" fill="#0ea5e9" />
+    <line x1="20" y1="82" x2="50" y2="82" stroke="#fff" stroke-width="2" />
+    <circle cx="35" cy="45" r="15" fill="none" stroke="#8b5cf6" stroke-width="2" />
+  </g>
+
+  <!-- Secured Shield / Gateway Wireframe -->
+  <g transform="translate(280, 75)">
+    <path d="M 0,0 L 50,0 C 50,30 35,60 0,70 C -35,60 -50,30 -50,0 Z" fill="rgba(139, 92, 246, 0.15)" stroke="#8b5cf6" stroke-width="3" />
+    <!-- Keyhole -->
+    <circle cx="0" cy="25" r="8" fill="#fff" />
+    <path d="M -4,31 L 4,31 L 6,48 L -6,48 Z" fill="#fff" />
+  </g>
+  
+  <text x="200" y="215" fill="#94a3b8" font-size="14" font-family="'Outfit', sans-serif" text-anchor="middle" font-weight="600">PM WANI WIRELESS GATEWAY</text>
+</svg>

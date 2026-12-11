@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cloudBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Card -->
+  <rect width="400" height="250" rx="16" fill="url(#cloudBg)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="2" />
+
+  <g transform="translate(35, 30)">
+    <!-- Dashboard Window -->
+    <rect width="330" height="160" rx="10" fill="#0b1120" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+    
+    <!-- Top Header -->
+    <rect width="330" height="26" rx="10" fill="#1e293b" />
+    <circle cx="16" cy="13" r="4" fill="#ef4444" />
+    <circle cx="28" cy="13" r="4" fill="#eab308" />
+    <circle cx="40" cy="13" r="4" fill="#22c55e" />
+    <rect x="65" y="7" width="160" height="12" rx="3" fill="#0f172a" />
+    <text x="145" y="16" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="600">Cloudora Auto-Backup Engine</text>
+
+    <!-- Center: Large Cloud Backup Graphic -->
+    <g transform="translate(115, 38)">
+      <!-- Cloud Shape -->
+      <path d="M 25,45 C 10,45 0,35 0,22 C 0,10 12,3 24,5 C 28,-3 46,-3 52,6 C 58,1 72,4 74,15 C 84,17 90,26 88,35 C 86,43 78,45 68,45 Z" fill="url(#purpleGrad)" transform="translate(10, 5)" />
+      
+      <!-- Sync arrows inside cloud -->
+      <path d="M 45,22 C 45,16 51,12 57,12 C 63,12 68,16 68,22" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" />
+      <polyline points="66,16 68,22 74,20" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M 68,28 C 68,34 62,38 56,38 C 50,38 45,34 45,28" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" />
+      <polyline points="47,34 45,28 39,30" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+
+      <!-- Status Indicator -->
+      <rect x="0" y="65" width="110" height="18" rx="4" fill="rgba(34, 197, 94, 0.15)" stroke="rgba(34, 197, 94, 0.4)" stroke-width="1" />
+      <text x="55" y="77" fill="#4ade80" font-size="7.5" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="700">● 100% HEALTHY • 2.4 TB BACKED UP</text>
+    </g>
+
+    <!-- Left Box: Source (EC2 + S3) -->
+    <g transform="translate(15, 42)">
+      <rect width="80" height="98" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      <text x="40" y="18" fill="#38bdf8" font-size="7.5" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="700">PRIMARY AWS</text>
+      
+      <rect x="10" y="26" width="60" height="16" rx="3" fill="#0f172a" />
+      <text x="40" y="37" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle">AWS EC2 Server</text>
+
+      <rect x="10" y="47" width="60" height="16" rx="3" fill="#0f172a" />
+      <text x="40" y="58" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle">MySQL RDS Data</text>
+
+      <rect x="10" y="68" width="60" height="16" rx="3" fill="#0f172a" />
+      <text x="40" y="79" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle">S3 Media Buckets</text>
+    </g>
+
+    <!-- Right Box: Destination (Cloudflare + Backblaze) -->
+    <g transform="translate(235, 42)">
+      <rect width="80" height="98" rx="6" fill="#1e293b" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+      <text x="40" y="18" fill="#a78bfa" font-size="7.5" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="700">COLD RECOVERY</text>
+
+      <rect x="10" y="26" width="60" height="16" rx="3" fill="#0f172a" />
+      <text x="40" y="37" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle">Backblaze B2 Vault</text>
+
+      <rect x="10" y="47" width="60" height="16" rx="3" fill="#0f172a" />
+      <text x="40" y="58" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle">Cloudflare CDN</text>
+
+      <rect x="10" y="68" width="60" height="16" rx="3" fill="#0f172a" />
+      <text x="40" y="79" fill="#94a3b8" font-size="7" font-family="'Inter', sans-serif" text-anchor="middle">Snapshot Timeline</text>
+    </g>
+  </g>
+
+  <!-- Bottom Title -->
+  <text x="200" y="222" fill="#cbd5e1" font-size="12" font-family="'Inter', sans-serif" text-anchor="middle" font-weight="700" letter-spacing="0.08em">CLOUDORA — AUTOMATED CLOUD BACKUP SAAS</text>
+</svg>
+

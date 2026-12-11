@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="aiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0d1728" />
+      <stop offset="100%" stop-color="#11223b" />
+    </linearGradient>
+
+    <!-- Emerald / Teal Gradient (Education & Certification) -->
+    <linearGradient id="aiEmerald" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+
+    <!-- Cyan Accent -->
+    <linearGradient id="aiCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <!-- Amber Gold for Badges -->
+    <linearGradient id="aiGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+
+    <!-- Glow Filter -->
+    <filter id="aiGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Card Background -->
+  <rect width="400" height="250" rx="12" fill="url(#aiBg)" stroke="rgba(255,255,255,0.07)" stroke-width="1.5"/>
+
+  <!-- Subtle Architecture Grid -->
+  <g opacity="0.1" stroke="#38bdf8" stroke-width="0.8">
+    <line x1="25" y1="40" x2="375" y2="40" stroke-dasharray="3,6"/>
+    <line x1="25" y1="85" x2="375" y2="85" stroke-dasharray="3,6"/>
+    <line x1="25" y1="130" x2="375" y2="130" stroke-dasharray="3,6"/>
+    <line x1="25" y1="175" x2="375" y2="175" stroke-dasharray="3,6"/>
+    <line x1="25" y1="220" x2="375" y2="220" stroke-dasharray="3,6"/>
+    <line x1="80" y1="20" x2="80" y2="230" stroke-dasharray="3,6"/>
+    <line x1="160" y1="20" x2="160" y2="230" stroke-dasharray="3,6"/>
+    <line x1="240" y1="20" x2="240" y2="230" stroke-dasharray="3,6"/>
+    <line x1="320" y1="20" x2="320" y2="230" stroke-dasharray="3,6"/>
+  </g>
+
+  <!-- Decorative ambient lighting -->
+  <circle cx="100" cy="115" r="70" fill="#10b981" opacity="0.07" filter="url(#softGlow)"/>
+  <circle cx="290" cy="115" r="70" fill="#0ea5e9" opacity="0.08" filter="url(#softGlow)"/>
+
+  <!-- ================= LEFT: LEARNING & CERTIFICATION ICONS ================= -->
+  <g transform="translate(40, 50)">
+    <!-- Section Title -->
+    <text x="0" y="0" font-family="'Outfit', 'Inter', sans-serif" font-size="9" font-weight="700" fill="#10b981" letter-spacing="1.2">AICERTS LEARNING SYSTEM</text>
+
+    <!-- 1. Graduation Cap (Education / Training) -->
+    <g transform="translate(42, 42)">
+      <!-- Outer Orbit Ring -->
+      <circle cx="0" cy="0" r="32" fill="none" stroke="rgba(16,185,129,0.25)" stroke-width="1.2" stroke-dasharray="3,4"/>
+      <circle cx="0" cy="0" r="26" fill="rgba(16,185,129,0.08)" stroke="url(#aiEmerald)" stroke-width="1.5" filter="url(#aiGlow)"/>
+
+      <!-- Mortarboard / Graduation Cap -->
+      <!-- Rhombus Top -->
+      <polygon points="0,-12 20,-3 0,6 -20,-3" fill="url(#aiEmerald)"/>
+      <polygon points="0,-12 20,-3 0,6 -20,-3" fill="none" stroke="#34d399" stroke-width="1"/>
+      <!-- Cap Base / Skullcap -->
+      <path d="M -12,2 L -12,9 C -12,13 12,13 12,9 L 12,2" fill="#059669" stroke="#34d399" stroke-width="1"/>
+      <!-- Tassel Ribbon & Ball -->
+      <path d="M 0,-3 L 15,2 L 17,9" fill="none" stroke="#fbbf24" stroke-width="1.4" stroke-linecap="round"/>
+      <circle cx="17" cy="10" r="1.8" fill="#fbbf24"/>
+    </g>
+
+    <!-- 2. Certification Badge with Star (Accreditation) -->
+    <g transform="translate(108, 42)">
+      <circle cx="0" cy="0" r="24" fill="rgba(245,158,11,0.08)" stroke="url(#aiGold)" stroke-width="1.2" filter="url(#aiGlow)"/>
+      <!-- Rosette / Scalloped Badge -->
+      <circle cx="0" cy="0" r="17" fill="rgba(245,158,11,0.15)" stroke="#fbbf24" stroke-width="1.2"/>
+      <!-- Star in Center -->
+      <polygon points="0,-8 2.4,-2.4 8,-2.4 3.6,1.4 5.2,7 0,3.6 -5.2,7 -3.6,1.4 -8,-2.4 -2.4,-2.4" fill="#fbbf24"/>
+      <!-- Hanging Ribbons -->
+      <path d="M -6,14 L -10,25 L -4,22 L 0,25 L -2,14" fill="#d97706" opacity="0.9"/>
+      <path d="M 2,14 L 0,25 L 4,22 L 10,25 L 6,14" fill="#f59e0b" opacity="0.9"/>
+    </g>
+
+    <!-- Partner Network Node Connector -->
+    <path d="M 42,75 L 42,92 L 108,92 L 108,75" fill="none" stroke="rgba(14,165,233,0.4)" stroke-width="1.2" stroke-dasharray="3,3"/>
+    <circle cx="75" cy="92" r="3" fill="#38bdf8" filter="url(#aiGlow)"/>
+    <text x="75" y="106" text-anchor="middle" font-family="'Inter', sans-serif" font-size="7.5" font-weight="600" fill="#94a3b8">Partner Network Flow</text>
+  </g>
+
+  <!-- ================= CENTER DIVIDER CONNECTOR ================= -->
+  <g transform="translate(182, 115)">
+    <line x1="0" y1="-50" x2="0" y2="50" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="2,4"/>
+    <circle cx="0" cy="0" r="10" fill="#0f172a" stroke="url(#aiCyan)" stroke-width="1.4"/>
+    <!-- Arrow pointing to portal -->
+    <path d="M -3,-4 L 3,0 L -3,4" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ================= RIGHT: PARTNER PORTAL DASHBOARD ================= -->
+  <g transform="translate(202, 48)">
+    <!-- Section Title -->
+    <text x="0" y="0" font-family="'Outfit', 'Inter', sans-serif" font-size="9" font-weight="700" fill="#38bdf8" letter-spacing="1.2">PARTNERS.AICERTS.AI</text>
+
+    <!-- Dashboard Mockup Window -->
+    <g transform="translate(0, 14)">
+      <!-- Window Frame -->
+      <rect width="168" height="106" rx="7" fill="rgba(15, 23, 42, 0.88)" stroke="rgba(14, 165, 233, 0.4)" stroke-width="1.2"/>
+      
+      <!-- Top Title Bar -->
+      <rect width="168" height="18" rx="7" fill="rgba(30, 41, 59, 0.7)"/>
+      <circle cx="10" cy="9" r="2.5" fill="#ef4444"/>
+      <circle cx="18" cy="9" r="2.5" fill="#f59e0b"/>
+      <circle cx="26" cy="9" r="2.5" fill="#10b981"/>
+      <text x="40" y="12" font-family="'Inter', sans-serif" font-size="6.5" font-weight="600" fill="#94a3b8">AiCerts Partner Management</text>
+
+      <!-- Dashboard Metric Cards -->
+      <!-- Metric 1: Certifications -->
+      <g transform="translate(10, 26)">
+        <rect width="44" height="26" rx="4" fill="rgba(16, 185, 129, 0.12)" stroke="rgba(16, 185, 129, 0.4)" stroke-width="0.8"/>
+        <text x="6" y="11" font-family="'Inter', sans-serif" font-size="5.5" fill="#a7f3d0">Certifications</text>
+        <text x="6" y="21" font-family="'Outfit', sans-serif" font-size="9" font-weight="700" fill="#10b981">1,450+</text>
+      </g>
+
+      <!-- Metric 2: Courses -->
+      <g transform="translate(62, 26)">
+        <rect width="44" height="26" rx="4" fill="rgba(14, 165, 233, 0.12)" stroke="rgba(14, 165, 233, 0.4)" stroke-width="0.8"/>
+        <text x="6" y="11" font-family="'Inter', sans-serif" font-size="5.5" fill="#bae6fd">Active Courses</text>
+        <text x="6" y="21" font-family="'Outfit', sans-serif" font-size="9" font-weight="700" fill="#38bdf8">48 Modules</text>
+      </g>
+
+      <!-- Metric 3: Partners -->
+      <g transform="translate(114, 26)">
+        <rect width="44" height="26" rx="4" fill="rgba(139, 92, 246, 0.12)" stroke="rgba(139, 92, 246, 0.4)" stroke-width="0.8"/>
+        <text x="6" y="11" font-family="'Inter', sans-serif" font-size="5.5" fill="#ddd6fe">Organizations</text>
+        <text x="6" y="21" font-family="'Outfit', sans-serif" font-size="9" font-weight="700" fill="#a855f7">Netcom</text>
+      </g>
+
+      <!-- Course Progress Track Row -->
+      <g transform="translate(10, 58)">
+        <rect width="148" height="18" rx="4" fill="rgba(30, 41, 59, 0.6)" stroke="rgba(255,255,255,0.06)" stroke-width="0.8"/>
+        <circle cx="10" cy="9" r="4" fill="#10b981"/>
+        <path d="M 8,9 L 9.5,10.5 L 12,7.5" fill="none" stroke="#ffffff" stroke-width="1.2"/>
+        <text x="20" y="11.5" font-family="'Inter', sans-serif" font-size="6" font-weight="600" fill="#f1f5f9">AI &amp; Machine Learning Cert</text>
+        <!-- Mini Progress bar -->
+        <rect x="100" y="6.5" width="40" height="5" rx="2.5" fill="rgba(255,255,255,0.1)"/>
+        <rect x="100" y="6.5" width="34" height="5" rx="2.5" fill="#10b981"/>
+      </g>
+
+      <!-- Tech Stack Badges Row -->
+      <g transform="translate(10, 82)">
+        <rect x="0" y="0" width="36" height="14" rx="3" fill="rgba(14,165,233,0.15)" stroke="rgba(14,165,233,0.3)" stroke-width="0.7"/>
+        <text x="18" y="9.5" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#38bdf8">React.js</text>
+
+        <rect x="42" y="0" width="36" height="14" rx="3" fill="rgba(239,68,68,0.15)" stroke="rgba(239,68,68,0.3)" stroke-width="0.7"/>
+        <text x="60" y="9.5" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#fca5a5">Laravel</text>
+
+        <rect x="84" y="0" width="32" height="14" rx="3" fill="rgba(245,158,11,0.15)" stroke="rgba(245,158,11,0.3)" stroke-width="0.7"/>
+        <text x="100" y="9.5" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#fbbf24">AWS</text>
+
+        <rect x="122" y="0" width="26" height="14" rx="3" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.3)" stroke-width="0.7"/>
+        <text x="135" y="9.5" text-anchor="middle" font-family="'Inter', sans-serif" font-size="6" font-weight="700" fill="#34d399">LMS</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- ================= BOTTOM STATUS FOOTER ================= -->
+  <g transform="translate(30, 205)">
+    <line x1="0" y1="0" x2="340" y2="0" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1"/>
+    <circle cx="0" cy="0" r="2.5" fill="#10b981"/>
+    <circle cx="340" cy="0" r="2.5" fill="#0ea5e9"/>
+
+    <g transform="translate(0, 10)">
+      <text x="0" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#94a3b8">PRODUCTION PORTAL:</text>
+      <text x="88" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="600" fill="#f8fafc">partners.aicerts.ai</text>
+    </g>
+    <g transform="translate(200, 10)">
+      <text x="0" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="700" fill="#34d399">PARTNERSHIP:</text>
+      <text x="62" y="8" font-family="'Inter', sans-serif" font-size="7" font-weight="600" fill="#38bdf8">Netcom Learning</text>
+    </g>
+  </g>
+</svg>
+
